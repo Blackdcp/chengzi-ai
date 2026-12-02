@@ -169,19 +169,21 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
     "codex-credits-500": lang === 'zh' ? "直充 500 点数额度到自己账号，突破周限额首选加餐包，充值立即到账（需有效订阅）。" : "Adds 500 Codex credits instantly to extend coding limits (active paid subscription required).",
     "codex-credits-1000": lang === 'zh' ? "直充 1000 点数额度到自己账号，重度 Codex CLI / IDE 开发者必备，立即到账（需有效订阅）。" : "Adds 1000 Codex credits instantly for heavy CLI/IDE coding (active paid subscription required).",
     "codex-credits-2500": lang === 'zh' ? "直充 2500 大额点数到自己账号，超高单价性价比，立即到账（需有效付费订阅）。" : "Adds 2500 Codex credits instantly with best per-credit value (active paid subscription required).",
-    "claude-ultra-ready": lang === 'zh' ? "Claude Ultra ($200档，原 MAX 20X) 已过 KYC 成品号！下单 1-2 天交付，保障首登及 30 天订阅。" : "KYC-verified Claude Ultra ($200/mo tier) ready account! Delivered in 1–2 days with first-login guarantee.",
+    "claude-max-5x-ready": lang === 'zh' ? "Claude MAX 5X ($100档) 免 KYC 现买现做成品号！预计 24 小时内交付，质保首登及订阅。" : "Made-to-order no-KYC Claude MAX 5X ($100/mo) ready account! Delivered within 24h with first-login warranty.",
     "claude-kyc-verify": lang === 'zh' ? "Claude 官方 KYC 验证协助，UU 远程一对一操作（10-30分钟），失败或过程中封号全额退款。" : "1-on-1 Claude KYC verification via UU Remote (10–30 mins). Full refund on failure or mid-process ban.",
     "claude-portal-verify": lang === 'zh' ? "Claude 门户验证专业协助，UU 远程一对一指导（10-30分钟），失败或过程中封号全额退款。" : "1-on-1 Claude Portal verification via UU Remote (10–30 mins). Full refund on failure or mid-process ban.",
-    "grok-plus": lang === 'zh' ? "新版多合一官方卡充，支持 Web / iOS / Android 全端通用，需无订阅状态充值。" : "New all-in-one official card top-up for Web, iOS, and Android (free tier required).",
-    "gemini-pro-18m": lang === 'zh' ? "🔥 Gemini Pro 3个月会员 + 5TB 云存储（xiaomi版），支持反重力4，代开充自己账户！" : "🔥 Gemini Pro 3-Month + 5TB Cloud Storage (xiaomi edition), supports Antigravity 4, direct top-up to your account!",
-    "gemini-ultra-5x-ios": lang === 'zh' ? "Google AI Ultra 5X ($99.99/月档) iOS 官方直充，低于官价，享 5 倍 Pro 算力与订阅质保。" : "Official iOS top-up for Google AI Ultra 5X ($99.99/mo tier), below USD rate with subscription warranty.",
-    "gemini-ultra-20x-ios": lang === 'zh' ? "立省 ¥270！Google AI Ultra 20X ($199.99/月顶配) iOS 官方直充，20 倍算力 + 30TB 云存。" : "Save ¥270! Official iOS top-up for Google AI Ultra 20X ($199.99/mo flagship), 20x quota + 30TB storage."
+    "grok-plus": lang === 'zh' ? "新版多合一官方卡充，支持 Web / iOS / Android 全端通用，需无订阅状态充值。" : "New all-in-one official card top-up for Web, iOS, and Android (no active plan required).",
+    "grok-premium": lang === 'zh' ? "新版多合一正规官方卡充，1-3 分钟自助秒充，全端通用，提供全程订阅质保。" : "Official all-in-one card top-up in 1–3 mins across Web, iOS, and Android with warranty.",
+    "grok-super-cdk": lang === 'zh' ? "新版多合一正规官方卡充，直通 xAI 高阶算力集群与实时全网检索，质保 30 天。" : "Official Grok Super card top-up across all platforms with 30-day subscription warranty.",
+    "grok-ultra": lang === 'zh' ? "xAI 旗舰 Ultra 顶配算力通道，直充自己账号，1-3 分钟秒到账，30 天全程质保。" : "xAI flagship Ultra tier topped up directly to your own account in 1–3 minutes.",
+    "gemini-ultra-5x-ios": lang === 'zh' ? "立省 ¥136！Google AI Ultra 5X ($99.99/月档) iOS 官方直充，5 倍 Pro 算力 + 20TB 云存。" : "Save ¥136! Official iOS top-up for Google AI Ultra 5X ($99.99/mo tier), 5x quota + 20TB storage.",
+    "gemini-ultra-20x-ios": lang === 'zh' ? "🔥 狂省 ¥600！Google AI Ultra 20X ($199.99/月顶配) iOS 官方直充仅 ¥850，20 倍算力 + 30TB 云存。" : "🔥 Save ¥600! Official iOS top-up for Google AI Ultra 20X ($199.99/mo flagship) for only ¥850, 20x quota + 30TB storage."
   };
 
   const getProductBadge = (product: Product) => {
-    if (product.id.includes("pro-20x") || product.id.includes("25x") || product.id.includes("50x") || product.id === "claude-ultra-ready" || product.id === "gemini-ultra-20x-ios") return lang === 'zh' ? "旗舰顶配" : "Flagship";
-    if (product.id === "chatgpt-plus-ph-account" || product.id === "gemini-pro-18m") return lang === 'zh' ? "超值爆款" : "Best Value";
-    if (product.id.includes("plus") || product.id === "claude-kyc-verify" || product.id === "gemini-ultra-5x-ios") return lang === 'zh' ? "高性价比" : "Popular";
+    if (product.id.includes("pro-20x") || product.id.includes("25x") || product.id.includes("50x") || product.id === "claude-max-5x-ready" || product.id === "grok-ultra" || product.id === "gemini-ultra-20x-ios") return lang === 'zh' ? "旗舰顶配" : "Flagship";
+    if (product.id === "chatgpt-plus-ph-account" || product.id === "gemini-ultra-5x-ios") return lang === 'zh' ? "超值爆款" : "Best Value";
+    if (product.id.includes("plus") || product.id === "claude-kyc-verify" || product.id === "grok-premium") return lang === 'zh' ? "高性价比" : "Popular";
     if (product.isHot) return lang === 'zh' ? "热门" : "Hot";
     return "";
   };
@@ -861,7 +863,7 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
                 <a href="#accounts" className="vercel-button cz-hero-primary" style={{ padding: "12px 28px", fontSize: 15, fontWeight: 700, textDecoration: "none" }}>{lang === 'zh' ? '立即选购 AI 账号' : 'Explore AI Accounts'}</a>
               </div>
               <div className="cz-hero-note">
-                {lang === 'zh' ? 'ChatGPT Plus/Pro/Codex · Claude Ultra/KYC · Grok · Gemini Ultra' : 'ChatGPT Plus/Pro/Codex · Claude Ultra/KYC · Grok · Gemini Ultra'}
+                {lang === 'zh' ? 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok 全系 · Gemini Ultra' : 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok Full Lineup · Gemini Ultra'}
               </div>
             </div>
 
@@ -1027,38 +1029,38 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
             {(lang === 'zh'
               ? [
                   {
-                    q: "ChatGPT Plus 的 ¥85、¥129、¥149、¥169 四款怎么选？",
-                    a: "追求极致性价比或备用号选【¥85 菲区半价成品号】；已有 Gmail 个人免费号想充自己号选【¥129 菲区官方卡充】（可囤5天，低于官方 $20 原价）；需要 iOS 通道选【¥149 iOS 官方秒充】（可囤3天）；想要高权重满周老号开箱即用选【¥169 独享老号成品号】。"
+                    q: "ChatGPT Plus 的 ¥85、¥129、¥145、¥169 四款怎么选？",
+                    a: "追求极致性价比或备用号选【¥85 菲区半价成品号】；已有 Gmail 个人免费号想充自己号选【¥129 菲区官方卡充】（可囤5天，低于官方 $20 原价）；需要 iOS 通道选【¥145 iOS 官方秒充】（可囤3天）；想要高权重满周老号开箱即用选【¥169 独享老号成品号】。"
                   },
                   {
                     q: "ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？",
-                    a: "【Pro 10X (¥715卡充 / ¥725 iOS / ¥799成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1420 iOS / ¥1250成品号)】对应官方 $200 档，比官价省 ¥150~¥200；【Pro 50X (¥3450卡充 / ¥3580 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
+                    a: "【Pro 10X (¥715卡充 / ¥719 iOS / ¥799成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1399 iOS / ¥1250成品号)】对应官方 $200 档，比官价省 ¥150~¥200；【Pro 50X (¥3450卡充 / ¥3580 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
                   },
                   {
-                    q: "Claude Ultra 过 K 成品号 (¥2250) 和 KYC / 门户验证服务怎么选？",
-                    a: "需要直接上车顶配 $200 档选【Claude Ultra 过 K 成品号 (¥2250)】，1-2 天交付且保障首登与 30 天订阅；已有自己的 Claude 账号触发验证选【KYC 验证 (¥125)】或【门户验证 (¥329)】，UU 远程一对一协助，验证失败或过程中封号全额退款。"
+                    q: "Claude MAX 5X 免K成品号 (¥1480) 和 KYC / 门户验证服务怎么选？",
+                    a: "不想折腾过验证选【Claude MAX 5X 免K成品号 (¥1480)】，现买现做 24 小时内交付，保障首登与订阅；已有自己的 Claude 账号触发验证选【KYC 验证 (¥125)】或【门户验证 (¥299)】，UU 远程一对一协助，验证失败或过程中封号全额退款。"
                   },
                   {
-                    q: "Gemini Ultra 5X (¥699) 与 Gemini Ultra 20X (¥1180) 怎么选？",
-                    a: "两款均为 iOS 官方正规直充自己 Google 账号并享订阅质保：【Gemini Ultra 5X (¥699)】对应官方 $99.99/月档，含 5 倍 Pro 算力与 20TB 云存；【Gemini Ultra 20X (¥1180)】对应官方 $199.99/月顶配档，比官价立省 ¥270，含 20 倍顶配算力与 30TB 云存，适合重度科研与连续 Agent 开发。"
+                    q: "Gemini Ultra 5X (¥589) 与 Gemini Ultra 20X (¥850) 怎么选？",
+                    a: "两款均为 iOS 官方正规直充自己 Google 账号并享订阅质保：【Gemini Ultra 5X (¥589)】对应官方 $99.99/月档（立省 ¥136），含 5 倍 Pro 算力与 20TB 云存；【Gemini Ultra 20X (¥850)】对应官方 $199.99/月顶配档，比官价狂省 ¥600，含 20 倍顶配算力与 30TB 云存。"
                   }
                 ]
               : [
                   {
-                    q: "How to choose between ChatGPT Plus ¥85, ¥129, ¥149, and ¥169?",
-                    a: "Pick ¥85 (PH Ready Account) for the lowest-cost turnkey access; ¥129 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; ¥149 (iOS Top-up, 3-day stockable); or ¥169 for a 1+ week aged ready account."
+                    q: "How to choose between ChatGPT Plus ¥85, ¥129, ¥145, and ¥169?",
+                    a: "Pick ¥85 (PH Ready Account) for the lowest-cost turnkey access; ¥129 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; ¥145 (iOS Top-up, 3-day stockable); or ¥169 for a 1+ week aged ready account."
                   },
                   {
                     q: "How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?",
-                    a: "Pro 10X (¥715 card / ¥725 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1420 iOS / ¥1250 ready) is the $200 tier saving ¥150–¥200; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Paid subscribers hitting coding caps can add Codex 250–2500 credit packs instantly."
+                    a: "Pro 10X (¥715 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1399 iOS / ¥1250 ready) is the $200 tier saving ¥150–¥200; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Paid subscribers hitting coding caps can add Codex 250–2500 credit packs instantly."
                   },
                   {
-                    q: "How do Claude Ultra Ready Account (¥2250) and KYC/Portal Verification work?",
-                    a: "Claude Ultra Ready Account (¥2250) delivers a KYC-verified $200/mo flagship account in 1–2 days with first-login + 30-day sub warranty. For existing accounts needing verification, choose KYC (¥125) or Portal (¥329) via UU Remote with full refund on failure."
+                    q: "How do Claude MAX 5X No-KYC Account (¥1480) and KYC/Portal Verification work?",
+                    a: "Claude MAX 5X No-KYC Account (¥1480) is made-to-order and delivered within 24h with first-login + sub warranty. For existing accounts needing verification, choose KYC (¥125) or Portal (¥299) via UU Remote with full refund on failure."
                   },
                   {
-                    q: "Gemini Ultra 5X (¥699) vs Gemini Ultra 20X (¥1180)?",
-                    a: "Both are official iOS direct top-ups to your own Google account with subscription warranty. Ultra 5X (¥699) maps to the $99.99/mo tier (5x Pro quota + 20TB storage), while Ultra 20X (¥1180) saves ¥270 vs $199.99/mo with 20x flagship compute and 30TB storage."
+                    q: "Gemini Ultra 5X (¥589) vs Gemini Ultra 20X (¥850)?",
+                    a: "Both are official iOS direct top-ups to your own Google account with subscription warranty. Ultra 5X (¥589, save ¥136) maps to the $99.99/mo tier (5x Pro quota + 20TB storage), while Ultra 20X (¥850) saves ¥600 vs $199.99/mo with 20x flagship compute and 30TB storage."
                   }
                 ]
             ).map(faq => (

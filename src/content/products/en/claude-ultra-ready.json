@@ -5,7 +5,7 @@
   "title": "Claude Ultra KYC-Verified Ready Account [First-Login Warranty]",
   "subtitle": "KYC-verified Claude Ultra ($200/mo tier, formerly Max 20x) turnkey account. Delivered in 1–2 days with first-login and 30-day subscription guarantee.",
   "price": 2250,
-  "order": 18,
+  "order": 99,
   "tags": [
     "Claude Ultra",
     "KYC Verified",
@@ -18,7 +18,7 @@
     "Built for heavy Claude Code and continuous agentic workflows",
     "Guaranteed first login and 30-day subscription validity"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "Buy Now ¥2250",
   "actionType": "buy",
   "orderName": "Claude Ultra KYC Ready Account",

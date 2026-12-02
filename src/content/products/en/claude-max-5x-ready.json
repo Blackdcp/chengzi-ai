@@ -1,0 +1,45 @@
+{
+  "id": "claude-max-5x-ready",
+  "categoryId": "claude",
+  "categoryName": "Claude",
+  "title": "Claude MAX 5X No-KYC Ready Account [First-Login Warranty]",
+  "subtitle": "Turnkey Claude MAX 5X ($100/mo tier) no-KYC private account. Made-to-order upon purchase, delivered within 24 hours with first-login & subscription warranty.",
+  "price": 1480,
+  "order": 18,
+  "tags": [
+    "Claude MAX 5X",
+    "No-KYC Account",
+    "Made-to-Order",
+    "First-Login Warranty"
+  ],
+  "deliveryNotice": "Made-to-order upon checkout, estimated delivery within 24 hours",
+  "features": [
+    "Dedicated Claude MAX 5X ($100/mo tier) ready account without KYC hassle",
+    "Made-to-order fresh account delivered within 24 hours",
+    "5x Pro compute quota for Claude Code & heavy coding, first-login + subscription warranty"
+  ],
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥1480",
+  "actionType": "buy",
+  "orderName": "Claude MAX 5X No-KYC Ready Account",
+  "isHot": true,
+  "warnings": [
+    "[Turnaround]: Made-to-order upon purchase; delivered within 24 hours.",
+    "[Warranty Scope]: Covers first login and subscription validity; subsequent account bans are excluded.",
+    "[IP Hygiene]: Use a clean dedicated US/EU residential IP and fixed browser profile."
+  ],
+  "detail": {
+    "title": "Claude MAX 5X No-KYC Ready Account · Made-to-Order",
+    "subtitle": "Private Claude MAX 5X ($100/mo tier) account delivered within 24 hours.",
+    "sections": [
+      {
+        "title": "Key Details",
+        "items": [
+          "Tier: Official Claude MAX 5X ($100/month) with 5x Pro quota.",
+          "Fulfillment: Made-to-order, delivered within 24 hours.",
+          "Warranty: Guarantees first login and active subscription (bans excluded)."
+        ]
+      }
+    ]
+  }
+}

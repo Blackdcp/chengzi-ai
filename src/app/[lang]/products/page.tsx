@@ -33,12 +33,12 @@ const copy = {
         description: 'ChatGPT Plus、Pro 10X/20X/50X 官方卡充/iOS直充/成品号，以及 Codex 250~2500 点数额度充值。',
       },
       claude: {
-        title: 'Claude Ultra 成品号与 KYC / 门户验证',
-        description: 'Claude Ultra 过 K 成品号，以及 UU 远程协助 KYC 验证与门户验证服务。',
+        title: 'Claude MAX 5X 免K成品号与 KYC / 门户验证',
+        description: 'Claude MAX 5X 免K现买现做成品号，以及 UU 远程协助 KYC 验证与门户验证服务。',
       },
       grok: {
-        title: 'Grok (xAI) 官方会员直充',
-        description: 'Grok Plus 新版多合一官方正规充值，全端通用。',
+        title: 'Grok (xAI) 全系会员官方直充',
+        description: 'Grok Plus、Premium、Super 与 Ultra 新版多合一官方正规充值，全端通用。',
       },
       gemini: {
         title: 'Gemini Ultra 会员 iOS 官方直充',
@@ -64,12 +64,12 @@ const copy = {
         description: 'Official ChatGPT Plus, Pro 10X/20X/50X card/iOS top-ups, ready accounts, and Codex 250–2500 credit packs.',
       },
       claude: {
-        title: 'Claude Ultra & KYC / Portal Verification',
-        description: 'KYC-verified Claude Ultra ready accounts and 1-on-1 UU Remote KYC / Portal verification.',
+        title: 'Claude MAX 5X & KYC / Portal Verification',
+        description: 'No-KYC made-to-order Claude MAX 5X ready accounts and 1-on-1 UU Remote KYC / Portal verification.',
       },
       grok: {
-        title: 'Grok (xAI) Official Top-up',
-        description: 'Grok Plus new all-in-one official top-up for Web, iOS, and Android.',
+        title: 'Grok (xAI) All-in-One Official Top-ups',
+        description: 'Grok Plus, Premium, Super, and Ultra all-in-one official top-ups for Web, iOS, and Android.',
       },
       gemini: {
         title: 'Gemini Ultra Official iOS Top-ups',

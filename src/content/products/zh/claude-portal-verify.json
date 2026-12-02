@@ -4,7 +4,7 @@
   "categoryName": "Claude",
   "title": "Claude 门户验证服务｜UU 远程协助【失败全退】",
   "subtitle": "Claude 门户验证协助服务，通过 UU 远程一对一指导处理，约 10～30 分钟完成，验证失败或过程中封号全额退款。",
-  "price": 329,
+  "price": 299,
   "order": 20,
   "tags": [
     "Claude",
@@ -19,7 +19,7 @@
     "验证失败或验证过程中封号享全额退款"
   ],
   "inStock": true,
-  "buyButtonText": "下单预约 ￥329",
+  "buyButtonText": "下单预约 ￥299",
   "actionType": "buy",
   "orderName": "Claude 门户验证服务",
   "isHot": false,

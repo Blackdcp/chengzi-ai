@@ -3,9 +3,9 @@
   "categoryId": "grok",
   "categoryName": "Grok",
   "title": "Grok Ultra 1-Month | Flagship All-in-One Official Top-up [30-Day Warranty]",
-  "subtitle": "[Grok Ultra Flagship] Top up your own account. Maximum xAI compute priority and deep reasoning.",
-  "price": 799,
-  "order": 99,
+  "subtitle": "[Grok Ultra Flagship] Official all-in-one top-up to your own account for maximum xAI compute bandwidth and priority.",
+  "price": 1580,
+  "order": 24,
   "tags": [
     "Grok Ultra",
     "Flagship Compute",
@@ -19,14 +19,14 @@
     "1-3 Mins Delivery",
     "30-Day Warranty"
   ],
-  "inStock": false,
-  "buyButtonText": "Buy Now ￥799",
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥1580",
   "actionType": "buy",
   "orderName": "Grok Ultra 1-Month Flagship",
   "isHot": true,
   "warnings": [
-    "Requires a free-tier account with 50% promo eligibility.",
-    "Full 30-day subscription warranty included. Account bans are not covered."
+    "Account must have no active subscription prior to top-up.",
+    "Full 30-day subscription warranty (pro-rated refund for drops); account bans excluded."
   ],
   "detail": {
     "title": "Grok Ultra 1-Month | Flagship Official Top-up",
@@ -35,8 +35,8 @@
       {
         "title": "Product Details",
         "items": [
-          "Official card recharge directly to your own Grok account (free tier with 50% promo required).",
-          "Self-service CDK completes recharge in 1-3 minutes across Web, iOS, and Android."
+          "Official top-up directly to your own Grok account across Web, iOS, and Android.",
+          "Instant 1–3 minute self-service redemption with 30-day subscription warranty."
         ]
       },
       {

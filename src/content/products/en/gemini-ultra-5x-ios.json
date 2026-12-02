@@ -3,14 +3,14 @@
   "categoryId": "gemini",
   "categoryName": "Gemini",
   "title": "Gemini Ultra 5X Monthly | iOS Official Top-up | Subscription Warranty",
-  "subtitle": "Google AI Ultra 5X ($99.99/mo tier) official iOS direct top-up to your own Google account. Below official USD pricing with subscription warranty.",
-  "price": 699,
-  "order": 23,
+  "subtitle": "Google AI Ultra 5X ($99.99/mo ≈ ¥725 tier) official iOS direct top-up — save ¥136! 5x Pro quota + 20TB storage with subscription warranty.",
+  "price": 589,
+  "order": 25,
   "tags": [
     "Gemini Ultra",
     "5X",
     "iOS Top-up",
-    "Sub Warranty"
+    "Save ¥136"
   ],
   "deliveryNotice": "Automated delivery for official iOS direct top-up",
   "features": [
@@ -19,7 +19,7 @@
     "5x Pro usage quota + massive Google One storage with subscription warranty"
   ],
   "inStock": true,
-  "buyButtonText": "Buy Now ¥699",
+  "buyButtonText": "Buy Now ¥589",
   "actionType": "buy",
   "orderName": "Gemini Ultra 5X iOS Top-up",
   "isHot": true,

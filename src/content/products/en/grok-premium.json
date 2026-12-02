@@ -3,9 +3,9 @@
   "categoryId": "grok",
   "categoryName": "Grok",
   "title": "Grok Premium 1-Month | All-in-One Official Top-up [Instant]",
-  "subtitle": "Top up your own account in 1-3 mins. Requires free-tier account with 50% promo eligibility.",
-  "price": 129,
-  "order": 99,
+  "subtitle": "Top up your own account in 1–3 mins. Official all-in-one card top-up for Web, iOS, and Android.",
+  "price": 259,
+  "order": 22,
   "tags": [
     "Grok Premium",
     "All-in-One",
@@ -19,13 +19,13 @@
     "1-3 Mins Delivery",
     "30-Day Warranty"
   ],
-  "inStock": false,
-  "buyButtonText": "Buy Now ￥129",
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥259",
   "actionType": "buy",
   "orderName": "Grok Premium 1-Month",
   "isHot": true,
   "warnings": [
-    "Account must be on the free tier with 50% promo eligibility; does not overwrite active plans.",
+    "Account must not have an active subscription; does not overwrite existing plans.",
     "Redeem CDK within 24 hours. Full 30-day pro-rated subscription warranty."
   ],
   "detail": {
@@ -35,8 +35,8 @@
       {
         "title": "Product Details",
         "items": [
-          "All-in-one card top-up supporting Android, iOS, and Web.",
-          "Requires a free-tier account eligible for the 50% discount promotion."
+          "All-in-one official card top-up supporting Android, iOS, and Web.",
+          "Requires an account without an active paid subscription; instant 1–3 min self-service redemption."
         ]
       },
       {

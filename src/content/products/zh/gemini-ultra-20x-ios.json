@@ -3,23 +3,23 @@
   "categoryId": "gemini",
   "categoryName": "Gemini",
   "title": "Gemini Ultra 20X 月卡｜iOS 官方充值｜质保订阅",
-  "subtitle": "Google AI Ultra 20X（官方 $199.99/月 ≈ ¥1450 档）iOS 官方直充，立省 ¥270！享 20 倍顶配额度与 30TB 云存储，质保订阅。",
-  "price": 1180,
-  "order": 24,
+  "subtitle": "Google AI Ultra 20X（官方 $199.99/月 ≈ ¥1450 档）iOS 官方直充，狂省 ¥600！享 20 倍顶配额度与 30TB 云存储，质保订阅。",
+  "price": 850,
+  "order": 26,
   "tags": [
     "Gemini Ultra",
     "20X",
     "iOS直充",
-    "立省¥270"
+    "狂省¥600"
   ],
   "deliveryNotice": "自动发货，按指引完成 iOS 官方直充",
   "features": [
-    "官方 $199.99/月（约 ¥1450）Google AI Ultra 20X 顶配档，立省 ¥270",
+    "官方 $199.99/月（约 ¥1450）Google AI Ultra 20X 顶配档，立省 ¥600",
     "iOS 官方正规渠道直充自己 Google 账号，享 20 倍 Pro 极限算力配额",
     "适合重度科研、Antigravity Agent 连续开发与视频生成，享订阅质保"
   ],
   "inStock": true,
-  "buyButtonText": "下单充值 ￥1180",
+  "buyButtonText": "下单充值 ￥850",
   "actionType": "buy",
   "orderName": "Gemini Ultra 20X iOS官方充值",
   "isHot": true,
@@ -30,13 +30,13 @@
   ],
   "detail": {
     "title": "Gemini Ultra 20X 月卡 · iOS 官方直充",
-    "subtitle": "Google AI Ultra 20X ($199.99/月顶配档) 正规 iOS 直充，比官价立省 ¥270。",
+    "subtitle": "Google AI Ultra 20X ($199.99/月顶配档) 正规 iOS 直充，比官价狂省 ¥600。",
     "sections": [
       {
         "title": "核心权益",
         "items": [
           "20X 顶配算力：Google 最高个人算力档位，满足高强度编码、多模态与连续 Agent 需求。",
-          "超值折扣：官价 $199.99（约 ¥1450），本站 iOS 官方直充仅 ¥1180，立省 ¥270。",
+          "超值折扣：官价 $199.99（约 ¥1450），本站 iOS 官方直充仅 ¥850，立省 ¥600。",
           "订阅质保：官方渠道正规充值，提供整月订阅质保。"
         ]
       }

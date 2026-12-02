@@ -5,7 +5,7 @@
   "title": "Claude Ultra 过 K 成品号【质保首登】",
   "subtitle": "Claude Ultra（原 MAX 20X / 官方 $200 档）已过 KYC 验证成品号！下单后 1～2 天交付，保障首登及 30 天订阅。",
   "price": 2250,
-  "order": 18,
+  "order": 99,
   "tags": [
     "Claude Ultra",
     "已过KYC",
@@ -18,7 +18,7 @@
     "解除 5 小时滚动限流痛点，重度 Claude Code 与 Agent 工程旗舰利器",
     "保障首登及 30 天订阅有效期，省去自行过 K 繁琐流程"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "下单购买 ￥2250",
   "actionType": "buy",
   "orderName": "Claude Ultra 过K成品号",

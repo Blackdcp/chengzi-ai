@@ -1,0 +1,52 @@
+{
+  "id": "claude-max-5x-ready",
+  "categoryId": "claude",
+  "categoryName": "Claude",
+  "title": "Claude MAX 5X 免K成品号【质保首登】",
+  "subtitle": "Claude MAX 5X（官方 $100/月档）免 KYC 独享成品号！下单后现买现做，预计 24 小时内交付，质保首登和订阅。",
+  "price": 1480,
+  "order": 18,
+  "tags": [
+    "Claude MAX 5X",
+    "免K成品号",
+    "现买现做",
+    "质保首登"
+  ],
+  "deliveryNotice": "下单后现买现做，预计 24 小时内交付",
+  "features": [
+    "Claude MAX 5X（官方 $100/月档）免 K 成品号，省去过 KYC 烦恼",
+    "下单后现买现做，预计 24 小时内交付独享账号",
+    "享 5 倍 Pro 算力额度，质保首登和 30 天订阅"
+  ],
+  "inStock": true,
+  "buyButtonText": "下单购买 ￥1480",
+  "actionType": "buy",
+  "orderName": "Claude MAX 5X 免K成品号",
+  "isHot": true,
+  "warnings": [
+    "【现买现做时效】：下单后现买现做，预计 24 小时内完成交付，急单请提前联系客服确认。",
+    "【质保范围】：质保首次正常登录及订阅状态，Claude 官方风控严格，账号后续封号不在质保范围内。",
+    "【防风控建议】：请使用纯净独享的欧美原生 IP 与固定浏览器环境登录，切勿多人共享或频繁切换节点。"
+  ],
+  "detail": {
+    "title": "Claude MAX 5X 免K成品号 · 现买现做",
+    "subtitle": "免 KYC 独享 Claude MAX 5X ($100档) 成品账号，下单后 24 小时内交付。",
+    "sections": [
+      {
+        "title": "核心优势与规格",
+        "items": [
+          "套餐档位：Anthropic 官方 Claude MAX 5X（$100/月档），畅享 5 倍 Pro 算力与重度 Claude Code 编程额度。",
+          "免 K 省心上车：现买现做独享免 K 成品号，无需自行准备海外资料过验证。",
+          "交付周期：下单后现买现做，预计 24 小时内交付。"
+        ]
+      },
+      {
+        "title": "质保与使用须知",
+        "items": [
+          "1. 质保首次正常登录与订阅有效期，不质保因 IP 异常或违规操作导致的封号。",
+          "2. 强烈建议搭配固定纯净欧美家宽 IP 使用，不要在多设备/脏节点间频繁切换。"
+        ]
+      }
+    ]
+  }
+}

@@ -3,9 +3,9 @@
   "categoryId": "grok",
   "categoryName": "Grok",
   "title": "Grok Super 1-Month | All-in-One Official Top-up [30-Day Warranty]",
-  "subtitle": "Top up your own account. Official card recharge (requires free tier with 50% promo eligibility).",
-  "price": 399,
-  "order": 99,
+  "subtitle": "Top up your own account with official Grok Super all-in-one card recharge in 1–3 minutes.",
+  "price": 799,
+  "order": 23,
   "tags": [
     "Grok Super",
     "官方充值",
@@ -18,14 +18,14 @@
     "支持 Web/iOS/Android 全端",
     "全程订阅质保"
   ],
-  "inStock": false,
-  "buyButtonText": "Buy Now ￥399",
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥799",
   "actionType": "buy",
   "orderName": "Grok Super 月卡",
   "isHot": true,
   "warnings": [
-    "Account must be on the free tier with 50% discount eligibility.",
-    "Full 30-day subscription warranty included. Account bans are not covered."
+    "Account must be free of active subscriptions before redeeming.",
+    "Full 30-day subscription warranty with pro-rated refund; account bans excluded."
   ],
   "detail": {
     "title": "Grok Super 1-Month | All-in-One Official Top-up",
@@ -34,8 +34,8 @@
       {
         "title": "Product Details",
         "items": [
-          "All-in-one official card top-up for your own account (requires free tier with 50% promo eligibility).",
-          "Self-service CDK completes recharge in 1-3 minutes."
+          "Official all-in-one card top-up directly onto your personal Grok account across Web, iOS, and Android.",
+          "Requires no active paid subscription; self-service key completes in 1–3 minutes."
         ]
       },
       {

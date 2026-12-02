@@ -3,23 +3,23 @@
   "categoryId": "gemini",
   "categoryName": "Gemini",
   "title": "Gemini Ultra 20X Monthly | iOS Official Top-up | Subscription Warranty",
-  "subtitle": "Google AI Ultra 20X ($199.99/mo ≈ ¥1450 tier) official iOS direct top-up — save ¥270! 20x Pro quota + 30TB storage with subscription warranty.",
-  "price": 1180,
-  "order": 24,
+  "subtitle": "Google AI Ultra 20X ($199.99/mo ≈ ¥1450 tier) official iOS direct top-up — save ¥600! 20x Pro quota + 30TB storage with subscription warranty.",
+  "price": 850,
+  "order": 26,
   "tags": [
     "Gemini Ultra",
     "20X",
     "iOS Top-up",
-    "Save ¥270"
+    "Save ¥600"
   ],
   "deliveryNotice": "Automated delivery for official iOS direct top-up",
   "features": [
-    "Official Google AI Ultra 20X ($199.99/mo) flagship tier — save ¥270 vs USD rate",
+    "Official Google AI Ultra 20X ($199.99/mo) flagship tier — save ¥600 vs USD rate",
     "Legitimate iOS top-up directly to your personal Google account",
     "20x Pro compute quota + 30TB storage with subscription warranty"
   ],
   "inStock": true,
-  "buyButtonText": "Buy Now ¥1180",
+  "buyButtonText": "Buy Now ¥850",
   "actionType": "buy",
   "orderName": "Gemini Ultra 20X iOS Top-up",
   "isHot": true,
@@ -36,7 +36,7 @@
         "title": "Key Benefits",
         "items": [
           "20x Pro quota for heavy developers, continuous agents, and multimodal workloads.",
-          "Save ¥270 compared to official $199.99/mo billing.",
+          "Save ¥600 compared to official $199.99/mo billing (only ¥850 via official iOS top-up).",
           "Subscription warranty included."
         ]
       }
