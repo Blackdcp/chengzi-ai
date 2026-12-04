@@ -4,7 +4,7 @@
   "categoryName": "Claude",
   "title": "Claude KYC 验证服务｜UU 远程协助【失败全退】",
   "subtitle": "Claude 官方 KYC 身份验证协助服务，通过 UU 远程一对一操作指导，通常 10～30 分钟完成，验证失败或过程中封号全额退款。",
-  "price": 125,
+  "price": 145,
   "order": 19,
   "tags": [
     "Claude",
@@ -19,7 +19,7 @@
     "验证失败或验证过程中封号享全额退款保障"
   ],
   "inStock": true,
-  "buyButtonText": "下单预约 ￥125",
+  "buyButtonText": "下单预约 ￥145",
   "actionType": "buy",
   "orderName": "Claude KYC 验证服务",
   "isHot": true,

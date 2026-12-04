@@ -4,7 +4,7 @@
   "categoryName": "Claude",
   "title": "Claude Portal Verification Service | UU Remote Assist [Refund on Failure]",
   "subtitle": "1-on-1 Claude Portal verification assistance via UU Remote (10–30 mins). Full refund if verification fails or account is banned during the process.",
-  "price": 299,
+  "price": 279,
   "order": 20,
   "tags": [
     "Claude",
@@ -19,7 +19,7 @@
     "Full refund if verification fails or ban occurs during the session"
   ],
   "inStock": true,
-  "buyButtonText": "Order Service ¥299",
+  "buyButtonText": "Order Service ¥279",
   "actionType": "buy",
   "orderName": "Claude Portal Verification Service",
   "isHot": false,

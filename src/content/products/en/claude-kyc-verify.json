@@ -4,7 +4,7 @@
   "categoryName": "Claude",
   "title": "Claude KYC Verification Service | UU Remote Assist [Refund on Failure]",
   "subtitle": "1-on-1 Claude KYC verification assistance via UU Remote (10–30 mins). Full refund if verification fails or account is banned during the process.",
-  "price": 125,
+  "price": 145,
   "order": 19,
   "tags": [
     "Claude",
@@ -19,7 +19,7 @@
     "Full refund if verification fails or ban occurs during verification"
   ],
   "inStock": true,
-  "buyButtonText": "Order Service ¥125",
+  "buyButtonText": "Order Service ¥145",
   "actionType": "buy",
   "orderName": "Claude KYC Verification Service",
   "isHot": true,

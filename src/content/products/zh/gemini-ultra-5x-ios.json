@@ -5,7 +5,7 @@
   "title": "Gemini Ultra 5X 月卡｜iOS 官方充值｜质保订阅",
   "subtitle": "Google AI Ultra 5X（官方 $99.99/月 ≈ ¥725 档）iOS 官方直充，立省 ¥136！含 5 倍 Pro 额度与 20TB 云存储，享订阅质保。",
   "price": 589,
-  "order": 25,
+  "order": 99,
   "tags": [
     "Gemini Ultra",
     "5X",
@@ -18,7 +18,7 @@
     "iOS 官方正规渠道直充自己 Google 账号，安全稳定",
     "5 倍 Pro 旗舰算力额度 + 超大 Google One 云存储，提供订阅质保"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "下单充值 ￥589",
   "actionType": "buy",
   "orderName": "Gemini Ultra 5X iOS官方充值",

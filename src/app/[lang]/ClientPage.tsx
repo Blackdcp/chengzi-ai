@@ -863,7 +863,7 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
                 <a href="#accounts" className="vercel-button cz-hero-primary" style={{ padding: "12px 28px", fontSize: 15, fontWeight: 700, textDecoration: "none" }}>{lang === 'zh' ? '立即选购 AI 账号' : 'Explore AI Accounts'}</a>
               </div>
               <div className="cz-hero-note">
-                {lang === 'zh' ? 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok 全系 · Gemini Ultra' : 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok Full Lineup · Gemini Ultra'}
+                {lang === 'zh' ? 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok 全系' : 'ChatGPT Plus/Pro/Codex · Claude MAX/KYC · Grok Full Lineup'}
               </div>
             </div>
 
@@ -915,7 +915,7 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
               { key: "claude", label: "Claude", count: productsByCategory.claude?.length || 0 },
               { key: "grok", label: "Grok", count: productsByCategory.grok?.length || 0 },
               { key: "gemini", label: "Gemini", count: productsByCategory.gemini?.length || 0 }
-            ].map(tab => {
+            ].filter(tab => tab.key === "all" || tab.count > 0).map(tab => {
               const isSelected = activeTab === tab.key;
               return (
                 <button
@@ -1034,15 +1034,15 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
                   },
                   {
                     q: "ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？",
-                    a: "【Pro 10X (¥715卡充 / ¥719 iOS / ¥799成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1399 iOS / ¥1250成品号)】对应官方 $200 档，比官价省 ¥150~¥200；【Pro 50X (¥3450卡充 / ¥3580 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
+                    a: "【Pro 10X (¥709卡充 / ¥719 iOS / ¥799成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1399 iOS / ¥1250成品号)】对应官方 $200 档，比官价省 ¥150~¥200；【Pro 50X (¥3450卡充 / ¥3580 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
                   },
                   {
                     q: "Claude MAX 5X 免K成品号 (¥1480) 和 KYC / 门户验证服务怎么选？",
-                    a: "不想折腾过验证选【Claude MAX 5X 免K成品号 (¥1480)】，现买现做 24 小时内交付，保障首登与订阅；已有自己的 Claude 账号触发验证选【KYC 验证 (¥125)】或【门户验证 (¥299)】，UU 远程一对一协助，验证失败或过程中封号全额退款。"
+                    a: "不想折腾过验证选【Claude MAX 5X 免K成品号 (¥1480)】，现买现做 24 小时内交付，保障首登与订阅；已有自己的 Claude 账号触发验证选【KYC 验证 (¥145)】或【门户验证 (¥279)】，UU 远程一对一协助，验证失败或过程中封号全额退款。"
                   },
                   {
-                    q: "Gemini Ultra 5X (¥589) 与 Gemini Ultra 20X (¥850) 怎么选？",
-                    a: "两款均为 iOS 官方正规直充自己 Google 账号并享订阅质保：【Gemini Ultra 5X (¥589)】对应官方 $99.99/月档（立省 ¥136），含 5 倍 Pro 算力与 20TB 云存；【Gemini Ultra 20X (¥850)】对应官方 $199.99/月顶配档，比官价狂省 ¥600，含 20 倍顶配算力与 30TB 云存。"
+                    q: "Grok Plus (¥75) / Premium (¥259) / Super (¥799) / Ultra (¥1580) 怎么选？",
+                    a: "全系为新版多合一官方正规卡充，支持 Web / iOS / Android 全端通用且享订阅质保：日常体验选【Plus ¥75】；常规高频与生图选【Premium ¥259】；高阶算力集群选【Super ¥799】；极限优先算力选【Ultra ¥1580】（充值需账号当前无生效订阅）。"
                   }
                 ]
               : [
@@ -1052,15 +1052,15 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
                   },
                   {
                     q: "How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?",
-                    a: "Pro 10X (¥715 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1399 iOS / ¥1250 ready) is the $200 tier saving ¥150–¥200; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Paid subscribers hitting coding caps can add Codex 250–2500 credit packs instantly."
+                    a: "Pro 10X (¥709 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1399 iOS / ¥1250 ready) is the $200 tier saving ¥150–¥200; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Paid subscribers hitting coding caps can add Codex 250–2500 credit packs instantly."
                   },
                   {
                     q: "How do Claude MAX 5X No-KYC Account (¥1480) and KYC/Portal Verification work?",
-                    a: "Claude MAX 5X No-KYC Account (¥1480) is made-to-order and delivered within 24h with first-login + sub warranty. For existing accounts needing verification, choose KYC (¥125) or Portal (¥299) via UU Remote with full refund on failure."
+                    a: "Claude MAX 5X No-KYC Account (¥1480) is made-to-order and delivered within 24h with first-login + sub warranty. For existing accounts needing verification, choose KYC (¥145) or Portal (¥279) via UU Remote with full refund on failure."
                   },
                   {
-                    q: "Gemini Ultra 5X (¥589) vs Gemini Ultra 20X (¥850)?",
-                    a: "Both are official iOS direct top-ups to your own Google account with subscription warranty. Ultra 5X (¥589, save ¥136) maps to the $99.99/mo tier (5x Pro quota + 20TB storage), while Ultra 20X (¥850) saves ¥600 vs $199.99/mo with 20x flagship compute and 30TB storage."
+                    q: "How to choose among Grok Plus (¥75), Premium (¥259), Super (¥799), and Ultra (¥1580)?",
+                    a: "All four tiers are official all-in-one card top-ups for Web, iOS, and Android with subscription warranty (no active subscription required). Pick Plus (¥75) for daily use, Premium (¥259) for regular AI & media, Super (¥799) for high-tier cluster access, or Ultra (¥1580) for top priority."
                   }
                 ]
             ).map(faq => (

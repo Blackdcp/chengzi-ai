@@ -64,7 +64,7 @@ export default async function Page({
               name: 'ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥715卡充/¥719 iOS/¥799成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1399 iOS/¥1250成品号) 对应官方 $200 档，比官价省 ¥150~¥200；Pro 50X (¥3450卡充/¥3580 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
+                text: 'Pro 10X (¥709卡充/¥719 iOS/¥799成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1399 iOS/¥1250成品号) 对应官方 $200 档，比官价省 ¥150~¥200；Pro 50X (¥3450卡充/¥3580 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
               },
             },
             {
@@ -72,15 +72,15 @@ export default async function Page({
               name: 'Claude MAX 5X 免K成品号 (¥1480) 与 KYC / 门户验证服务怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: '免过验证直接上车选 Claude MAX 5X 免K成品号 (¥1480)，现买现做 24 小时内交付，保障首登及订阅；已有账号触发验证选 KYC 验证 (¥125) 或门户验证 (¥299)，UU 远程一对一协助，失败或过程中封号全额退款。',
+                text: '免过验证直接上车选 Claude MAX 5X 免K成品号 (¥1480)，现买现做 24 小时内交付，保障首登及订阅；已有账号触发验证选 KYC 验证 (¥145) 或门户验证 (¥279)，UU 远程一对一协助，失败或过程中封号全额退款。',
               },
             },
             {
               '@type': 'Question',
-              name: 'Gemini Ultra 5X (¥589) 与 Gemini Ultra 20X (¥850) 有什么区别？',
+              name: 'Grok Plus (¥75) / Premium (¥259) / Super (¥799) / Ultra (¥1580) 怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: '两款均为官方 iOS 直充自己 Google 账号并享订阅质保：Gemini Ultra 5X (¥589，立省 ¥136) 对应 $99.99/月档含 5x 算力与 20TB 云存；Gemini Ultra 20X (¥850，比官价 $199.99 狂省 ¥600) 含 20x 顶配算力与 30TB 云存。',
+                text: '全系为新版多合一官方正规卡充，全端通用且享订阅质保：Plus (¥75) 适合日常入门，Premium (¥259) 适合高频对话与生图，Super (¥799) 享高阶算力，Ultra (¥1580) 享顶配优先算力。',
               },
             },
           ]
@@ -98,15 +98,15 @@ export default async function Page({
               name: 'How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥715 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1399 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Codex 250–2500 credit packs top up active paid accounts instantly.',
+                text: 'Pro 10X (¥709 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1399 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Codex 250–2500 credit packs top up active paid accounts instantly.',
               },
             },
             {
               '@type': 'Question',
-              name: 'Gemini Ultra 5X (¥589) vs Gemini Ultra 20X (¥850)?',
+              name: 'How to choose among Grok Plus (¥75), Premium (¥259), Super (¥799), and Ultra (¥1580)?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Both are official iOS top-ups with subscription warranty. Gemini Ultra 5X (¥589, save ¥136) is the $99.99/mo tier (5x quota + 20TB storage), and Gemini Ultra 20X (¥850, saving ¥600 vs $199.99 USD) unlocks 20x flagship compute + 30TB storage.',
+                text: 'All tiers are official all-in-one card top-ups across Web, iOS, and Android with warranty: Plus (¥75) for daily use, Premium (¥259) for regular AI & media, Super (¥799) for high-tier compute, and Ultra (¥1580) for top priority.',
               },
             },
           ],

@@ -5,7 +5,7 @@
   "title": "ChatGPT US Physical SIM Verification [1-Month Valid][OpenAI Only]",
   "subtitle": "Real US physical phone number for OpenAI/ChatGPT registration and phone verification.",
   "price": 15,
-  "order": 17,
+  "order": 99,
   "tags": [
     "实体卡接码",
     "美国号码",
@@ -18,7 +18,7 @@
     "非虚拟号接码",
     "专为 OpenAI 验证打造"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "Buy Now ￥15",
   "actionType": "buy",
   "orderName": "ChatGPT 美国实体卡接码",
