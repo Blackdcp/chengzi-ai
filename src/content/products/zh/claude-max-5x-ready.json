@@ -5,7 +5,7 @@
   "title": "Claude MAX 5X 免K成品号【质保首登】",
   "subtitle": "Claude MAX 5X（官方 $100/月档）免 KYC 独享成品号！下单后现买现做，预计 24 小时内交付，质保首登和订阅。",
   "price": 1480,
-  "order": 18,
+  "order": 99,
   "tags": [
     "Claude MAX 5X",
     "免K成品号",
@@ -18,7 +18,7 @@
     "下单后现买现做，预计 24 小时内交付独享账号",
     "享 5 倍 Pro 算力额度，质保首登和 30 天订阅"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "下单购买 ￥1480",
   "actionType": "buy",
   "orderName": "Claude MAX 5X 免K成品号",

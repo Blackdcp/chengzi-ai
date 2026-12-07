@@ -33,8 +33,8 @@ const copy = {
         description: 'ChatGPT Plus、Pro 10X/20X/50X 官方卡充/iOS直充/成品号，以及 Codex 250~2500 点数额度充值。',
       },
       claude: {
-        title: 'Claude MAX 5X 免K成品号与 KYC / 门户验证',
-        description: 'Claude MAX 5X 免K现买现做成品号，以及 UU 远程协助 KYC 验证与门户验证服务。',
+        title: 'Claude Pro 官方充值与 KYC / 门户验证',
+        description: 'Claude Pro 官方 SK 免密秒充，以及 UU 远程协助 KYC 验证与门户验证服务。',
       },
       grok: {
         title: 'Grok (xAI) 全系会员官方直充',
@@ -64,8 +64,8 @@ const copy = {
         description: 'Official ChatGPT Plus, Pro 10X/20X/50X card/iOS top-ups, ready accounts, and Codex 250–2500 credit packs.',
       },
       claude: {
-        title: 'Claude MAX 5X & KYC / Portal Verification',
-        description: 'No-KYC made-to-order Claude MAX 5X ready accounts and 1-on-1 UU Remote KYC / Portal verification.',
+        title: 'Claude Pro Top-up & KYC / Portal Verification',
+        description: 'Official passwordless Claude Pro SK top-up and 1-on-1 UU Remote KYC / Portal verification.',
       },
       grok: {
         title: 'Grok (xAI) All-in-One Official Top-ups',

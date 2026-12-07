@@ -5,7 +5,7 @@
   "title": "Claude MAX 5X No-KYC Ready Account [First-Login Warranty]",
   "subtitle": "Turnkey Claude MAX 5X ($100/mo tier) no-KYC private account. Made-to-order upon purchase, delivered within 24 hours with first-login & subscription warranty.",
   "price": 1480,
-  "order": 18,
+  "order": 99,
   "tags": [
     "Claude MAX 5X",
     "No-KYC Account",
@@ -18,7 +18,7 @@
     "Made-to-order fresh account delivered within 24 hours",
     "5x Pro compute quota for Claude Code & heavy coding, first-login + subscription warranty"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "Buy Now ¥1480",
   "actionType": "buy",
   "orderName": "Claude MAX 5X No-KYC Ready Account",

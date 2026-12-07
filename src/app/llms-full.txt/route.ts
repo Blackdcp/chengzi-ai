@@ -48,14 +48,15 @@ ${sections ? `- **Detailed Specifications**:\n${sections}` : ''}`
 > Chinese Storefront: ${siteUrl}/zh
 > English Storefront: ${siteUrl}/en
 > Support Email: chengziai2026@163.com
-> Last Updated: 2026-12-04
+> Last Updated: 2026-12-07
 
 ## 1. Platform Overview
 
-橙子 AI (ChengZi AI / Orange AI) is a premier independent AI subscription & ready-account platform serving developers, researchers, quantitative teams, and creators. We provide official payment channel recharges (24/7 self-service CDK keys and iOS in-app passwordless top-ups), Codex credits, Claude verification assistance, and high-trust aged ready accounts across frontier AI ecosystems:
-1. **OpenAI ChatGPT & Codex**: Plus (¥85–¥169), Pro 10X $100 tier (¥709–¥799), Pro 20X $200 tier (¥1250–¥1399), Pro 50X $500 tier (¥3450–¥3580), and Codex Extra Credits (250/500/1000/2500 credits, ¥95–¥779).
-2. **Anthropic Claude**: Claude MAX 5X No-KYC made-to-order ready account ($100 tier, ¥1480), plus 1-on-1 UU Remote KYC Verification (¥145) and Portal Verification (¥279) with full refund on failure.
+橙子 AI (ChengZi AI / Orange AI) is a premier independent AI subscription & ready-account platform serving developers, researchers, quantitative teams, and creators. We provide official payment channel recharges (24/7 self-service CDK keys and iOS in-app passwordless top-ups), Codex credits, Claude verification assistance, and high-trust aged ready accounts across four frontier AI ecosystems:
+1. **OpenAI ChatGPT & Codex**: Plus (¥85–¥169), Pro 10X $100 tier (¥709–¥799), Pro 20X $200 tier (¥1250–¥1380), Pro 50X $500 tier (¥3450–¥3580), and Codex Extra Credits (250/500/1000/2500 credits, ¥95–¥779).
+2. **Anthropic Claude**: Claude Pro official passwordless SK top-up (¥165), plus 1-on-1 UU Remote KYC Verification (¥145) and Portal Verification (¥279) with full refund on failure.
 3. **xAI Grok**: All-in-One official card top-ups for Grok Plus (¥75), Grok Premium (¥259), Grok Super (¥799), and Grok Ultra (¥1580).
+4. **Google Gemini**: Official iOS direct top-ups for Gemini Ultra 5X (¥789) and Gemini Ultra 20X (¥1368, save ¥82 vs $199.99 USD).
 
 ---
 
@@ -83,16 +84,17 @@ ${detailedSpecs}
 
 ### Q2: ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？
 - **Pro 10X（¥709 卡充 / ¥719 iOS / ¥799 成品号）**：对应官方 $100 美元档，卡充款可囤 5 天且低于官方汇率价。
-- **Pro 20X（¥1300 卡充 / ¥1399 iOS / ¥1250 成品号）**：对应官方 $200 美元档，比官方直充立省 ¥150–¥200，重度科研与全栈工程主力款。
+- **Pro 20X（¥1300 卡充 / ¥1380 iOS / ¥1250 成品号）**：对应官方 $200 美元档，比官方直充立省 ¥70–¥200，重度科研与全栈工程主力款。
 - **Pro 50X（¥3450 卡充 / ¥3580 iOS）**：对应官方 $500 美元顶配档，享 50X 极限算力与最高 Codex 配额。
 - **Codex 额外点数包（250点 ¥95 / 500点 ¥179 / 1000点 ¥329 / 2500点 ¥779）**：面向已有有效付费订阅的 ChatGPT 用户，立即到账扩充 Codex 编码额度（非 API 余额）。
 
-### Q3: Claude MAX 5X 免K成品号 (¥1480) 与 KYC / 门户验证服务如何运作？
-- **Claude MAX 5X 免K成品号（¥1480）**：对应官方 $100/月 Claude MAX 5X 档，现买现做 24 小时内交付，保障首登及订阅（不质保封号）。
+### Q3: Claude Pro 月卡 (¥165) 与 KYC / 门户验证服务如何运作？
+- **Claude Pro 月卡（¥165）**：官方正规 SK 免密自助秒充，无需提供账号密码，1–3 分钟到账，提供 30 天订阅质保。
 - **Claude KYC 验证（¥145）/ 门户验证（¥279）**：通过 UU 远程一对一协助，约 10–30 分钟完成；验证失败或验证过程中封号全额退款（通过 5 分钟后不再质保后续封号）。
 
-### Q4: Grok Plus (¥75) / Premium (¥259) / Super (¥799) / Ultra (¥1580) 充值有什么要求？
-- 全系采用新版多合一官方正规卡充，支持 Web / iOS / Android 全端通用，需当前无生效订阅状态充值，1–3 分钟自助秒充到账，提供全程订阅质保。
+### Q4: Gemini Ultra 5X (¥789) / 20X (¥1368) 与 Grok 全系怎么选？
+- **Gemini Ultra 5X（¥789）/ 20X（¥1368）**：官方 iOS 正规直充，20X 比官价 $199.99 立省 ¥82，含 20TB/30TB 云存并提供订阅质保。
+- **Grok Plus (¥75) / Premium (¥259) / Super (¥799) / Ultra (¥1580)**：新版多合一官方正规卡充，全端通用，需当前无生效订阅状态充值，提供全程订阅质保。
 
 ---
 
