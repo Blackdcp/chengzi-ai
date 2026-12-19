@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getDictionary } from '../../../lib/dictionaries'
-import { getProducts } from '../../../lib/api'
+import { getProductsLive } from '../../../lib/api'
 import type { Product } from '../../../types/product'
+
+export const revalidate = 300
 
 type ProductsIndexPageProps = {
   params: Promise<{ lang: 'zh' | 'en' }>
@@ -33,16 +35,16 @@ const copy = {
         description: 'ChatGPT Plus、Pro 10X/20X/50X 官方卡充/iOS直充/成品号，以及 Codex 250~2500 点数额度充值。',
       },
       claude: {
-        title: 'Claude Pro 官方充值与 KYC / 门户验证',
-        description: 'Claude Pro 官方 SK 免密秒充，以及 UU 远程协助 KYC 验证与门户验证服务。',
+        title: 'Claude MAX 5X 过K成品号与 KYC / 门户验证',
+        description: 'Claude MAX 5X 过K现买现做成品号，以及 UU 远程协助 KYC 验证与门户验证服务。',
       },
       grok: {
         title: 'Grok (xAI) 全系会员官方直充',
         description: 'Grok Plus、Premium、Super 与 Ultra 新版多合一官方正规充值，全端通用。',
       },
       gemini: {
-        title: 'Gemini Ultra 会员 iOS 官方直充',
-        description: 'Gemini Ultra 5X 与 20X 月卡 iOS 官方正规直充自己账户，享订阅质保。',
+        title: 'Gemini Pro / Ultra 会员 iOS 官方直充',
+        description: 'Gemini Pro 与 Gemini Ultra 5X 月卡 iOS 官方正规直充自己账户，享订阅质保。',
       },
       other: {
         title: '其他服务',
@@ -64,16 +66,16 @@ const copy = {
         description: 'Official ChatGPT Plus, Pro 10X/20X/50X card/iOS top-ups, ready accounts, and Codex 250–2500 credit packs.',
       },
       claude: {
-        title: 'Claude Pro Top-up & KYC / Portal Verification',
-        description: 'Official passwordless Claude Pro SK top-up and 1-on-1 UU Remote KYC / Portal verification.',
+        title: 'Claude MAX 5X & KYC / Portal Verification',
+        description: 'KYC-verified made-to-order Claude MAX 5X ready accounts and 1-on-1 UU Remote KYC / Portal verification.',
       },
       grok: {
         title: 'Grok (xAI) All-in-One Official Top-ups',
         description: 'Grok Plus, Premium, Super, and Ultra all-in-one official top-ups for Web, iOS, and Android.',
       },
       gemini: {
-        title: 'Gemini Ultra Official iOS Top-ups',
-        description: 'Official iOS direct top-ups for Gemini Ultra 5X and 20X with subscription warranty.',
+        title: 'Gemini Pro & Ultra Official iOS Top-ups',
+        description: 'Official iOS direct top-ups for Gemini Pro and Gemini Ultra 5X with subscription warranty.',
       },
       other: {
         title: 'Other Services',
@@ -144,8 +146,9 @@ function stripHtml(value: string) {
   return value.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
 }
 
-function getIndexableProducts(lang: 'zh' | 'en') {
-  return getProducts(lang).filter(product => product.actionType !== 'link' && product.inStock)
+async function getIndexableProducts(lang: 'zh' | 'en') {
+  const products = await getProductsLive(lang)
+  return products.filter(product => product.actionType !== 'link' && product.inStock)
 }
 
 function groupProducts(lang: 'zh' | 'en', products: Product[]): ProductGroup[] {
@@ -177,7 +180,7 @@ function groupProducts(lang: 'zh' | 'en', products: Product[]): ProductGroup[] {
 export default async function ProductsIndexPage({ params }: ProductsIndexPageProps) {
   const { lang } = await params
   const dict = await getDictionary(lang)
-  const products = getIndexableProducts(lang)
+  const products = await getIndexableProducts(lang)
   const groupedProducts = groupProducts(lang, products)
   const pageCopy = copy[lang]
 

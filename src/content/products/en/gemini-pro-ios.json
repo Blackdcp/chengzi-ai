@@ -1,0 +1,45 @@
+{
+  "id": "gemini-pro-ios",
+  "categoryId": "gemini",
+  "categoryName": "Gemini",
+  "title": "Gemini Pro 1-Month | iOS Official Top-up [Subscription Warranty]",
+  "subtitle": "Google AI Pro ($19.99/mo tier) official iOS direct top-up to your own Google account. Matches official USD rate with no foreign card needed and subscription warranty.",
+  "price": 145,
+  "order": 21,
+  "tags": [
+    "Gemini Pro",
+    "1X",
+    "iOS Top-up",
+    "Sub Warranty"
+  ],
+  "deliveryNotice": "Automated delivery for official iOS direct top-up",
+  "features": [
+    "Official Google AI Pro ($19.99/mo) tier matching direct USD rate with no foreign card required",
+    "Legitimate iOS top-up directly onto your personal Google account",
+    "Full Gemini Pro access + 2TB Google One cloud storage with subscription warranty"
+  ],
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥145",
+  "actionType": "buy",
+  "orderName": "Gemini Pro 1-Month (iOS Official Top-up)",
+  "isHot": true,
+  "warnings": [
+    "[Prerequisites]: Exit any Google Family Group and ensure no conflicting active plan.",
+    "[Account Age]: Aged Google accounts are recommended to avoid Google risk checks.",
+    "[Warranty]: Covers subscription validity during the billing cycle."
+  ],
+  "detail": {
+    "title": "Gemini Pro 1-Month · iOS Official Direct Top-up",
+    "subtitle": "Official iOS recharge for Google AI Pro ($19.99/mo) with subscription warranty.",
+    "sections": [
+      {
+        "title": "Key Benefits",
+        "items": [
+          "Direct official iOS top-up to your personal Google account.",
+          "Unlocks Gemini Pro reasoning models and 2TB Google One storage.",
+          "Full monthly subscription warranty included."
+        ]
+      }
+    ]
+  }
+}

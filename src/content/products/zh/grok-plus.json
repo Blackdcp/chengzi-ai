@@ -5,7 +5,7 @@
   "title": "Grok Plus 月卡｜新版多合一｜官方正规充值【质保订阅】",
   "subtitle": "充值到自己账号。新版多合一套餐官方卡充，支持 Web / iOS / Android 全端通用。",
   "price": 75,
-  "order": 21,
+  "order": 99,
   "tags": [
     "Grok Plus",
     "新版多合一",
@@ -18,7 +18,7 @@
     "支持 Web/iOS/Android",
     "全程订阅质保"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "下单购买 ￥75",
   "actionType": "buy",
   "orderName": "Grok Plus 月卡（新版多合一）",

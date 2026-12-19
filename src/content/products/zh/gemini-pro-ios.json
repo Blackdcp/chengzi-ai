@@ -1,0 +1,45 @@
+{
+  "id": "gemini-pro-ios",
+  "categoryId": "gemini",
+  "categoryName": "Gemini",
+  "title": "Gemini Pro 月卡｜iOS 官方正规充值【质保订阅】",
+  "subtitle": "Google AI Pro（官方 $19.99/月 ≈ ¥145 档）iOS 官方正规直充自己账号！免海外双币卡，享完整订阅质保。",
+  "price": 145,
+  "order": 21,
+  "tags": [
+    "Gemini Pro",
+    "1X",
+    "iOS直充",
+    "质保订阅"
+  ],
+  "deliveryNotice": "自动发货，按指引完成 iOS 官方直充自己账号",
+  "features": [
+    "官方 $19.99/月 Google AI Pro 1X 档位，1:1 持平官价免海外信用卡",
+    "iOS 官方正规渠道直充自己 Google 账号，安全稳定",
+    "畅享 Gemini Pro 旗舰模型、NotebookLM Plus 与 2TB 云存储，享订阅质保"
+  ],
+  "inStock": true,
+  "buyButtonText": "下单充值 ￥145",
+  "actionType": "buy",
+  "orderName": "Gemini Pro 月卡（iOS官方直充）",
+  "isHot": true,
+  "warnings": [
+    "【充值前提】：请确保当前 Google 账号已退出家庭组且无冲突生效会员。",
+    "【账号建议】：建议使用稳定常用的老 Google 账号，避免新号触发 Google 风控。",
+    "【质保说明】：提供订阅周期内官方订阅质保，违规使用导致的封号不在质保范围内。"
+  ],
+  "detail": {
+    "title": "Gemini Pro 月卡 · iOS 官方正规直充",
+    "subtitle": "Google AI Pro ($19.99/月档) 正规 iOS 直充自己账号，质保订阅。",
+    "sections": [
+      {
+        "title": "核心权益",
+        "items": [
+          "官方正规直充：直充到您自己的 Google 账号，持平官方美元汇率价且免外卡烦恼。",
+          "完整 Pro 权益：畅享 Gemini Pro 深度推理模型、2TB Google One 云存储与开发辅助能力。",
+          "订阅质保：提供整月订阅质保，周期内售后无忧。"
+        ]
+      }
+    ]
+  }
+}

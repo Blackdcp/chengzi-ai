@@ -1,5 +1,5 @@
 import { getDictionary } from '../../lib/dictionaries'
-import { getProducts } from '../../lib/api'
+import { getProductsLive } from '../../lib/api'
 import { getGuides } from '../../lib/guides'
 import { buildProductJsonLd } from '../../lib/productSchema'
 import ClientPage from './ClientPage'
@@ -15,7 +15,7 @@ export default async function Page({
   const resolvedSearchParams = await searchParams
   const refCode = resolvedSearchParams.ref || ''
   const dict = await getDictionary(resolvedParams.lang)
-  const products = getProducts(resolvedParams.lang)
+  const products = await getProductsLive(resolvedParams.lang)
   const activeProducts = products.filter(p => p.inStock && p.actionType !== 'link')
   const guides = getGuides(resolvedParams.lang).slice(0, 4)
   const organizationJsonLd = {
@@ -64,23 +64,23 @@ export default async function Page({
               name: 'ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥709卡充/¥719 iOS/¥799成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1380 iOS/¥1250成品号) 对应官方 $200 档；Pro 50X (¥3450卡充/¥3580 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
+                text: 'Pro 10X (¥709卡充/¥719 iOS/¥788成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1420 iOS/¥1250成品号) 对应官方 $200 档；Pro 50X (¥3399卡充/¥3560 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
               },
             },
             {
               '@type': 'Question',
-              name: 'Claude Pro 月卡 (¥165) 与 KYC / 门户验证服务怎么选？',
+              name: 'Claude MAX 5X 过K成品号 (¥1450) 与 KYC / 门户验证服务怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: '充自己账号选 Claude Pro 月卡 (¥165)，官方 SK 免密秒充质保 30 天；已有账号触发验证选 KYC 验证 (¥145) 或门户验证 (¥279)，UU 远程一对一协助，失败或过程中封号全额退款。',
+                text: '直接上车过验证独享号选 Claude MAX 5X 过K成品号 (¥1450)，现买现做 24 小时内交付，保障首登及订阅；已有账号触发验证选 KYC 验证 (¥145) 或门户验证 (¥279)，UU 远程一对一协助，失败或过程中封号全额退款。',
               },
             },
             {
               '@type': 'Question',
-              name: 'Gemini Ultra 5X (¥789) / 20X (¥1368) 与 Grok 全系怎么选？',
+              name: 'Gemini Pro (¥145) 与 Gemini Ultra 5X (¥789) 怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Gemini Ultra 5X (¥789) / 20X (¥1368，低于官价 $199.99 立省 ¥82) 为官方 iOS 直充享订阅质保；Grok Plus (¥75) / Premium (¥259) / Super (¥799) / Ultra (¥1580) 为新版多合一官方卡充，全端通用。',
+                text: '两款均为官方 iOS 正规直充自己 Google 账号并享订阅质保：Gemini Pro (¥145) 持平官方 $19.99 档，适合日常对话与 2TB 云存；Gemini Ultra 5X (¥789) 对应 $99.99/月高阶档，含 5x 算力与 20TB 云存。',
               },
             },
           ]
@@ -98,15 +98,15 @@ export default async function Page({
               name: 'How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥709 card / ¥719 iOS / ¥799 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1380 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3450 card / ¥3580 iOS) is the $500 flagship. Codex 250–2500 credit packs top up active paid accounts instantly.',
+                text: 'Pro 10X (¥709 card / ¥719 iOS / ¥788 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1420 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3399 card / ¥3560 iOS) is the $500 flagship. Codex 250–2500 credit packs top up active paid accounts instantly.',
               },
             },
             {
               '@type': 'Question',
-              name: 'How do Gemini Ultra 5X/20X and Grok tiers compare?',
+              name: 'Gemini Pro (¥145) vs Gemini Ultra 5X (¥789)?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Gemini Ultra 5X (¥789) and 20X (¥1368, save ¥82 vs $199.99/mo) are official iOS top-ups with warranty. Grok Plus (¥75), Premium (¥259), Super (¥799), and Ultra (¥1580) are official all-in-one top-ups across Web, iOS, and Android.',
+                text: 'Both are official iOS top-ups with subscription warranty: Gemini Pro (¥145) matches the $19.99/mo tier with 2TB storage, while Gemini Ultra 5X (¥789) is the $99.99/mo tier with 5x quota and 20TB storage.',
               },
             },
           ],

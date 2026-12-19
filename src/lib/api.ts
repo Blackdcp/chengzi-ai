@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import { Product } from '../types/product'
+import { applyUpstreamSyncToProducts, getUpstreamSyncSnapshot } from './beibeiUpstream'
 
 export function getProducts(lang: 'zh' | 'en'): Product[] {
   const dirPath = path.join(process.cwd(), 'src', 'content', 'products', lang)
@@ -26,7 +27,18 @@ export function getProducts(lang: 'zh' | 'en'): Product[] {
   return products
 }
 
+export async function getProductsLive(lang: 'zh' | 'en'): Promise<Product[]> {
+  const localProducts = getProducts(lang)
+  const snapshot = await getUpstreamSyncSnapshot()
+  return applyUpstreamSyncToProducts(localProducts, snapshot, lang)
+}
+
 export function getProductBySlug(lang: 'zh' | 'en', slug: string): Product | null {
   const products = getProducts(lang)
+  return products.find(p => p.id === slug) || null
+}
+
+export async function getProductBySlugLive(lang: 'zh' | 'en', slug: string): Promise<Product | null> {
+  const products = await getProductsLive(lang)
   return products.find(p => p.id === slug) || null
 }

@@ -1,0 +1,45 @@
+{
+  "id": "chatgpt-sms-once",
+  "categoryId": "chatgpt",
+  "categoryName": "ChatGPT",
+  "title": "ChatGPT Physical SIM Short-Term SMS Verification [Single Use]",
+  "subtitle": "Real physical SIM short-term SMS verification for ChatGPT / OpenAI. Single SMS only — use immediately upon retrieval.",
+  "price": 9,
+  "order": 17,
+  "tags": [
+    "Physical SIM",
+    "Short-Term SMS",
+    "Single Use",
+    "Instant"
+  ],
+  "deliveryNotice": "Automated delivery — redeem immediately when ready to receive SMS",
+  "features": [
+    "Real non-VoIP physical carrier number with high pass rate",
+    "Dedicated to single-use OpenAI / ChatGPT SMS verification",
+    "Automated 24/7 instant delivery"
+  ],
+  "inStock": true,
+  "buyButtonText": "Buy Now ¥9",
+  "actionType": "buy",
+  "orderName": "ChatGPT Single-Use SMS Verification",
+  "isHot": false,
+  "warnings": [
+    "[Single Use]: Each number receives one verification code only.",
+    "[Use Immediately]: Short-term number; retrieve only when ready to enter on OpenAI.",
+    "[Scope]: For ChatGPT / OpenAI SMS verification only."
+  ],
+  "detail": {
+    "title": "ChatGPT Physical SIM · Single-Use SMS Verification",
+    "subtitle": "Real physical SIM one-time verification code for ChatGPT / OpenAI.",
+    "sections": [
+      {
+        "title": "Usage Guidelines",
+        "items": [
+          "Supports 1 SMS verification code for OpenAI / ChatGPT.",
+          "Prepare your verification screen before retrieving the number.",
+          "Instant 24/7 automated delivery."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatgpt-sms-once",
+  "categoryId": "chatgpt",
+  "categoryName": "ChatGPT",
+  "title": "ChatGPT 实体手机号｜短效接码【仅限一次】",
+  "subtitle": "真实实体手机号短效接码服务，每个号码仅可接收一条 ChatGPT / OpenAI 验证码，获取后请及时使用。",
+  "price": 9,
+  "order": 17,
+  "tags": [
+    "实体手机号",
+    "短效接码",
+    "仅限一次",
+    "自动发货"
+  ],
+  "deliveryNotice": "卡密自动发货，获取号码后请立即接收验证码",
+  "features": [
+    "真实实体手机卡号码，高通过率不挑号段",
+    "专用于 OpenAI / ChatGPT 单次短信验证",
+    "下单即发，经济实惠"
+  ],
+  "inStock": true,
+  "buyButtonText": "下单购买 ￥9",
+  "actionType": "buy",
+  "orderName": "ChatGPT 实体手机号短效接码（一次）",
+  "isHot": false,
+  "warnings": [
+    "【仅限一次】：每个号码仅支持接收一条验证码，使用一次即失效，不可重复接码。",
+    "【及时使用】：本商品为短效接码服务，提取号码后请立即完成验证，切勿囤号。",
+    "【限定用途】：仅限 ChatGPT / OpenAI 相关验证接码，不支持其他平台。"
+  ],
+  "detail": {
+    "title": "ChatGPT 实体手机号 · 短效单次接码",
+    "subtitle": "真实实体手机卡单次接码，获取后请立即使用。",
+    "sections": [
+      {
+        "title": "使用说明",
+        "items": [
+          "适用范围：仅限 OpenAI / ChatGPT 注册或安全验证单次短信接码。",
+          "有效次数：每个号码仅可接收 1 条验证码，请准备好注册/验证页面后再提取号码。",
+          "自动发货：下单后即刻获取，24 小时自助使用。"
+        ]
+      }
+    ]
+  }
+}
