@@ -1,7 +1,7 @@
-import { getProductsLive } from '../../lib/api'
+import { getProducts } from '../../lib/api'
 import { getGuides } from '../../lib/guides'
 
-export const revalidate = 300
+export const dynamic = 'force-static'
 
 const siteUrl = 'https://cheng-zi-ai.com'
 
@@ -11,10 +11,9 @@ function formatLinks(items: { title: string; url: string; description?: string }
     .join('\n')
 }
 
-export async function GET() {
-  const [zhAll, enAll] = await Promise.all([getProductsLive('zh'), getProductsLive('en')])
-  const zhProducts = zhAll.filter(product => product.actionType !== 'link' && product.inStock)
-  const enProducts = enAll.filter(product => product.actionType !== 'link' && product.inStock)
+export function GET() {
+  const zhProducts = getProducts('zh').filter(product => product.actionType !== 'link' && product.inStock)
+  const enProducts = getProducts('en').filter(product => product.actionType !== 'link' && product.inStock)
   const zhGuides = getGuides('zh').slice(0, 30)
   const enGuides = getGuides('en').slice(0, 30)
 

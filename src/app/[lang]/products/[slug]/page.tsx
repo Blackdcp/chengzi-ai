@@ -1,13 +1,11 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { getProductBySlugLive, getProducts } from '../../../../lib/api'
+import { getProductBySlug, getProducts } from '../../../../lib/api'
 import { getDictionary } from '../../../../lib/dictionaries'
 import { buildProductJsonLd } from '../../../../lib/productSchema'
 import type { Product } from '../../../../types/product'
 
 import { Metadata } from 'next'
-
-export const revalidate = 300
 
 type ProductDetailSection = NonNullable<NonNullable<Product["detail"]>["sections"]>[number];
 type ProductFaq = {
@@ -94,7 +92,7 @@ export async function generateMetadata({
   params: Promise<{ lang: 'en' | 'zh'; slug: string }>
 }): Promise<Metadata> {
   const resolvedParams = await params
-  const product = await getProductBySlugLive(resolvedParams.lang, resolvedParams.slug)
+  const product = getProductBySlug(resolvedParams.lang, resolvedParams.slug)
   const dict = await getDictionary(resolvedParams.lang)
 
   if (!product) {
@@ -151,7 +149,7 @@ export default async function ProductPage({
   params: Promise<{ lang: 'en' | 'zh'; slug: string }>
 }) {
   const resolvedParams = await params
-  const product = await getProductBySlugLive(resolvedParams.lang, resolvedParams.slug)
+  const product = getProductBySlug(resolvedParams.lang, resolvedParams.slug)
   const dict = await getDictionary(resolvedParams.lang)
   const productDescription = product?.subtitle.replace(/<[^>]*>?/gm, '') || ''
 

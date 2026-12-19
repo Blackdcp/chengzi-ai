@@ -1,5 +1,5 @@
 import { getDictionary } from '../../lib/dictionaries'
-import { getProductsLive } from '../../lib/api'
+import { getProducts } from '../../lib/api'
 import { getGuides } from '../../lib/guides'
 import { buildProductJsonLd } from '../../lib/productSchema'
 import ClientPage from './ClientPage'
@@ -15,7 +15,7 @@ export default async function Page({
   const resolvedSearchParams = await searchParams
   const refCode = resolvedSearchParams.ref || ''
   const dict = await getDictionary(resolvedParams.lang)
-  const products = await getProductsLive(resolvedParams.lang)
+  const products = getProducts(resolvedParams.lang)
   const activeProducts = products.filter(p => p.inStock && p.actionType !== 'link')
   const guides = getGuides(resolvedParams.lang).slice(0, 4)
   const organizationJsonLd = {

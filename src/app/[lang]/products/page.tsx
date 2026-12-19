@@ -1,10 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getDictionary } from '../../../lib/dictionaries'
-import { getProductsLive } from '../../../lib/api'
+import { getProducts } from '../../../lib/api'
 import type { Product } from '../../../types/product'
-
-export const revalidate = 300
 
 type ProductsIndexPageProps = {
   params: Promise<{ lang: 'zh' | 'en' }>
@@ -146,9 +144,8 @@ function stripHtml(value: string) {
   return value.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
 }
 
-async function getIndexableProducts(lang: 'zh' | 'en') {
-  const products = await getProductsLive(lang)
-  return products.filter(product => product.actionType !== 'link' && product.inStock)
+function getIndexableProducts(lang: 'zh' | 'en') {
+  return getProducts(lang).filter(product => product.actionType !== 'link' && product.inStock)
 }
 
 function groupProducts(lang: 'zh' | 'en', products: Product[]): ProductGroup[] {
@@ -180,7 +177,7 @@ function groupProducts(lang: 'zh' | 'en', products: Product[]): ProductGroup[] {
 export default async function ProductsIndexPage({ params }: ProductsIndexPageProps) {
   const { lang } = await params
   const dict = await getDictionary(lang)
-  const products = await getIndexableProducts(lang)
+  const products = getIndexableProducts(lang)
   const groupedProducts = groupProducts(lang, products)
   const pageCopy = copy[lang]
 
