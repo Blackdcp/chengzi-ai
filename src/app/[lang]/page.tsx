@@ -53,10 +53,10 @@ export default async function Page({
         ? [
             {
               '@type': 'Question',
-              name: 'ChatGPT Plus 的 ¥85、¥129、¥145、¥169 四款怎么选？',
+              name: 'ChatGPT Plus 的 ¥85、¥129、¥145、¥165 四款怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: '追求极致性价比选 ¥85 菲区半价成品号；已有 Gmail 个人免费号想充自己号选 ¥129 菲区官方卡充（可囤5天，低于官方 $20 原价）；需要 iOS 通道选 ¥145 iOS 官方秒充（可囤3天）；想要高权重满周老号选 ¥169 独享老号成品号。',
+                text: '追求极致性价比选 ¥85 菲区半价成品号；已有 Gmail 个人免费号想充自己号选 ¥129 菲区官方卡充（可囤5天，低于官方 $20 原价）；需要 iOS 通道选 ¥145 iOS 官方秒充（可囤3天）；想要高权重满周老号选 ¥165 独享老号成品号。',
               },
             },
             {
@@ -64,7 +64,7 @@ export default async function Page({
               name: 'ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥709卡充/¥719 iOS/¥788成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1420 iOS/¥1250成品号) 对应官方 $200 档；Pro 50X (¥3399卡充/¥3560 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
+                text: 'Pro 10X (¥705卡充/¥719 iOS/¥769成品号) 对应官方 $100 档；Pro 20X (¥1300卡充/¥1430 iOS/¥1210成品号) 对应官方 $200 档；Pro 50X (¥3370卡充/¥3580 iOS) 对应官方 $500 顶配档；Codex 250~2500 点数包支持有效付费订阅账号即充即到。',
               },
             },
             {
@@ -77,20 +77,20 @@ export default async function Page({
             },
             {
               '@type': 'Question',
-              name: 'Gemini Pro (¥145) 与 Gemini Ultra 5X (¥789) 怎么选？',
+              name: 'Gemini Pro (¥139) 与 Gemini Ultra 5X (¥759) / 20X (¥1530) 怎么选？',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: '两款均为官方 iOS 正规直充自己 Google 账号并享订阅质保：Gemini Pro (¥145) 持平官方 $19.99 档，适合日常对话与 2TB 云存；Gemini Ultra 5X (¥789) 对应 $99.99/月高阶档，含 5x 算力与 20TB 云存。',
+                text: '三款均为官方 iOS 正规直充自己 Google 账号并享订阅质保：Gemini Pro (¥139) 低于官价 $19.99 含 2TB 云存；Gemini Ultra 5X (¥759) 含 5x 算力与 20TB 云存；Gemini Ultra 20X (¥1530) 含 20x 顶配算力与 30TB 云存。',
               },
             },
           ]
         : [
             {
               '@type': 'Question',
-              name: 'How to choose between ChatGPT Plus ¥85, ¥129, ¥145, and ¥169?',
+              name: 'How to choose between ChatGPT Plus $13, $19, $21, and $24?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pick ¥85 (PH Ready Account) for lowest-cost turnkey access; ¥129 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; ¥145 for iOS top-up; or ¥169 for a 1+ week aged ready account.',
+                text: 'Pick $13 (PH Ready Account, save $7) for lowest-cost turnkey access; $19 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; $21 for iOS top-up; or $24 for a 1+ week aged ready account.',
               },
             },
             {
@@ -98,15 +98,15 @@ export default async function Page({
               name: 'How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Pro 10X (¥709 card / ¥719 iOS / ¥788 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1420 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3399 card / ¥3560 iOS) is the $500 flagship. Codex 250–2500 credit packs top up active paid accounts instantly.',
+                text: 'Pro 10X ($101 card / $103 iOS / $110 ready) is the $100 tier; Pro 20X ($186 card / $205 iOS / $173 ready) is the $200 tier; Pro 50X ($482 card / $512 iOS) is the $500 flagship. Codex 250–2500 credit packs ($15–$113) top up active paid accounts instantly.',
               },
             },
             {
               '@type': 'Question',
-              name: 'Gemini Pro (¥145) vs Gemini Ultra 5X (¥789)?',
+              name: 'Gemini Pro ($20) vs Gemini Ultra 5X ($109) / 20X ($219)?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Both are official iOS top-ups with subscription warranty: Gemini Pro (¥145) matches the $19.99/mo tier with 2TB storage, while Gemini Ultra 5X (¥789) is the $99.99/mo tier with 5x quota and 20TB storage.',
+                text: 'All three are official iOS top-ups with subscription warranty: Gemini Pro ($20) matches $19.99/mo with 2TB storage; Ultra 5X ($109) unlocks 5x quota + 20TB; Ultra 20X ($219) unlocks 20x flagship compute + 30TB.',
               },
             },
           ],

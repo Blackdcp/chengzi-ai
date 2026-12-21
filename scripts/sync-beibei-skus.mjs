@@ -35,6 +35,7 @@ const DO_PUSH = args.has('--push')
 
 const DEFAULT_BASE_URL = 'https://bei-bei.shop'
 const REQUEST_TIMEOUT_MS = 10000
+const USD_EXCHANGE_RATE = 7.0 // EN storefront USD conversion divisor (covers PayPal fees cleanly)
 
 // Load .env.local if variables aren't already in process.env (works on Node 18+ without --env-file)
 function loadDotEnvLocal() {
@@ -358,9 +359,15 @@ async function fetchAllUpstreamSkus() {
   return allEntries
 }
 
+function computeUsdPrice(cnyPrice) {
+  if (!Number.isFinite(cnyPrice) || cnyPrice <= 0) return 0
+  return Math.ceil(cnyPrice / USD_EXCHANGE_RATE)
+}
+
 function replaceButtonPrice(buttonText, newPrice, lang) {
-  if (!buttonText) return lang === 'zh' ? `下单购买 ￥${newPrice}` : `Buy Now ¥${newPrice}`
-  return buttonText.replace(/[￥¥]\d+(\.\d+)?/, lang === 'zh' ? `￥${newPrice}` : `¥${newPrice}`)
+  const formatted = lang === 'zh' ? `￥${newPrice}` : `$${newPrice}`
+  if (!buttonText) return lang === 'zh' ? `下单购买 ${formatted}` : `Buy Now ${formatted}`
+  return buttonText.replace(/[￥¥$]\s*\d+(\.\d+)?/, () => formatted)
 }
 
 function runGit(gitArgs) {
@@ -414,7 +421,8 @@ async function main() {
 
       if (live) {
         nextInStock = live.active && live.stock > 0
-        nextPrice = computeRetailPrice(product.id, live.vipCost) || product.price
+        const nextCnyPrice = computeRetailPrice(product.id, live.vipCost) || product.price
+        nextPrice = lang === 'en' ? computeUsdPrice(nextCnyPrice) : nextCnyPrice
         nextOrder = nextInStock ? (DEFAULT_ACTIVE_ORDER[product.id] ?? product.order ?? 50) : 99
       } else if (API_MANAGED_LOCAL_IDS.has(product.id)) {
         nextInStock = false
@@ -436,7 +444,14 @@ async function main() {
             id: product.id,
             stock: `${product.inStock ? '在售' : '售罄'} -> ${nextInStock ? `在售(${live?.stock ?? 0})` : '售罄'}`,
             vipCost: live ? `¥${live.vipCost}` : '-',
-            price: `¥${product.price} -> ¥${nextPrice}`,
+            price: `¥${product.price} -> ¥${nextPrice} ($${computeUsdPrice(nextPrice)})`,
+          })
+        } else if (!changes.some(c => c.id === product.id)) {
+          changes.push({
+            id: product.id,
+            stock: `${product.inStock ? 'inStock' : 'out'} -> ${nextInStock ? 'inStock' : 'out'}`,
+            vipCost: live ? `¥${live.vipCost}` : '-',
+            price: `EN $${product.price} -> $${nextPrice}`,
           })
         }
         if (!IS_DRY_RUN) {

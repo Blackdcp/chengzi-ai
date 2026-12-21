@@ -353,7 +353,7 @@ export function buildProductJsonLd(product: Product, lang: 'zh' | 'en') {
     offers: {
       '@type': 'Offer',
       url: `https://cheng-zi-ai.com/${lang}/products/${product.id}`,
-      priceCurrency: 'CNY',
+      priceCurrency: isZh ? 'CNY' : 'USD',
       price: product.price,
       priceValidUntil: '2027-12-31',
       itemCondition: 'https://schema.org/NewCondition',

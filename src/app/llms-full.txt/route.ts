@@ -11,10 +11,11 @@ export function GET() {
   const zhGuides = getGuides('zh').slice(0, 40)
 
   const tableRows = zhProducts
-    .map(
-      p =>
-        `| ${p.categoryName} | [${p.title}](${siteUrl}/zh/products/${p.id}) | ¥${p.price} | ${p.deliveryNotice} | ${p.tags.join(', ')} |`
-    )
+    .map(p => {
+      const enMatch = enProducts.find(e => e.id === p.id)
+      const priceCol = enMatch ? `¥${p.price} / $${enMatch.price} USD` : `¥${p.price}`
+      return `| ${p.categoryName} | [${p.title}](${siteUrl}/zh/products/${p.id}) | ${priceCol} | ${p.deliveryNotice} | ${p.tags.join(', ')} |`
+    })
     .join('\n')
 
   const detailedSpecs = zhProducts
@@ -24,7 +25,7 @@ export function GET() {
         .map(s => `  - **${s.title}**: ${s.items.join(' ')}`)
         .join('\n')
       const warnings = (p.warnings || []).map(w => `  - ⚠️ ${w}`).join('\n')
-      return `### ${p.order}. ${p.title} (¥${p.price} CNY)
+      return `### ${p.order}. ${p.title} (¥${p.price} CNY${enMatch ? ` / $${enMatch.price} USD` : ''})
 - **Slug / ID**: \`${p.id}\`
 - **Category**: ${p.categoryName}
 - **Chinese URL**: ${siteUrl}/zh/products/${p.id}
@@ -48,20 +49,20 @@ ${sections ? `- **Detailed Specifications**:\n${sections}` : ''}`
 > Chinese Storefront: ${siteUrl}/zh
 > English Storefront: ${siteUrl}/en
 > Support Email: chengziai2026@163.com
-> Last Updated: 2026-12-19
+> Last Updated: 2026-12-21
 
 ## 1. Platform Overview
 
-橙子 AI (ChengZi AI / Orange AI) is a premier independent AI subscription & ready-account platform serving developers, researchers, quantitative teams, and creators. We provide official payment channel recharges (24/7 self-service CDK keys and iOS in-app passwordless top-ups), Codex credits, Claude verification assistance, and high-trust aged ready accounts across frontier AI ecosystems:
-1. **OpenAI ChatGPT & Codex**: Plus (¥85–¥169), Pro 10X $100 tier (¥709–¥788), Pro 20X $200 tier (¥1250–¥1420), Pro 50X $500 tier (¥3399–¥3560), Codex Extra Credits (250/500/1000/2500 credits, ¥95–¥779), and single-use physical SIM SMS verification (¥9).
-2. **Anthropic Claude**: Claude MAX 5X KYC-verified made-to-order ready account ($100 tier, ¥1450), plus 1-on-1 UU Remote KYC Verification (¥145) and Portal Verification (¥279) with full refund on failure.
-3. **Google Gemini**: Official iOS direct top-ups for Gemini Pro (¥145) and Gemini Ultra 5X (¥789).
+橙子 AI (ChengZi AI / Orange AI) is a premier independent AI subscription & ready-account platform serving developers, researchers, quantitative teams, and creators. Chinese storefront (\`/zh\`) is priced in CNY (¥) and English storefront (\`/en\`) is priced in USD ($):
+1. **OpenAI ChatGPT & Codex**: Plus (¥85–¥165 / $13–$24), Pro 10X $100 tier (¥705–¥769 / $101–$110), Pro 20X $200 tier (¥1210–¥1430 / $173–$205), Pro 50X $500 tier (¥3370–¥3580 / $482–$512), Codex Extra Credits (250–2500 credits, ¥99–¥785 / $15–$113), and single-use physical SIM SMS verification (¥9 / $2).
+2. **Anthropic Claude**: Claude MAX 5X KYC-verified made-to-order ready account ($100 tier, ¥1450 / $208), plus 1-on-1 UU Remote KYC Verification (¥145 / $21) and Portal Verification (¥279 / $40) with full refund on failure.
+3. **Google Gemini**: Official iOS direct top-ups for Gemini Pro (¥139 / $20), Gemini Ultra 5X (¥759 / $109), and Gemini Ultra 20X (¥1530 / $219).
 
 ---
 
-## 2. Complete In-Stock Product Pricing Matrix (CNY / 人民币)
+## 2. Complete In-Stock Product Pricing Matrix (CNY / USD)
 
-| Category | Product Name & Direct Link | Price (CNY) | Delivery Speed & Method | Key Highlights |
+| Category | Product Name & Direct Link | Price (CNY / USD) | Delivery Speed & Method | Key Highlights |
 | :--- | :--- | :--- | :--- | :--- |
 ${tableRows}
 

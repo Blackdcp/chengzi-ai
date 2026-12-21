@@ -157,14 +157,14 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
     "chatgpt-plus-ios": lang === 'zh' ? "iOS 官方正规通道充值，无需账号密码，卡密可囤 3 天，1-3 分钟极速秒充。" : "Official iOS in-app top-up, no password needed, 3-day stockable key, 1-3 mins delivery.",
     "chatgpt-plus-ready": lang === 'zh' ? "注册满一周以上纯净老号 + 顶级 IP 订阅，含完整 2FA 资料，独享开箱即用。" : "Dedicated aged account with 1-month Plus and full 2FA access included.",
     "chatgpt-pro-10x-ready": lang === 'zh' ? "高权重满周老号 + 官方 Pro 10X ($100档) 1个月订阅，含完整 2FA，开箱即用。" : "1+ week aged account pre-loaded with official Pro 10X ($100 tier) & 2FA.",
-    "chatgpt-pro-20x-ready": lang === 'zh' ? "比官方 $200 美元直充立省 ¥200！满周高权重老号 + Pro 20X 1个月订阅，含 2FA。" : "Save ¥200 vs official $200 rate! Aged ready account with Pro 20X & 2FA.",
+    "chatgpt-pro-20x-ready": lang === 'zh' ? "比官方 $200 美元直充立省 ¥200！满周高权重老号 + Pro 20X 1个月订阅，含 2FA。" : "Save $27 vs official $200 rate! Aged ready account with Pro 20X & 2FA.",
     "chatgpt-sms-verify": lang === 'zh' ? "美国真实实体手机卡接码，有效期约 25 天，专为 OpenAI / ChatGPT 注册与验证打造。" : "Real US physical SIM verification (~25 days valid), dedicated to OpenAI / ChatGPT.",
     "chatgpt-sms-once": lang === 'zh' ? "真实实体手机号短效单次接码（仅限一次），下单自动发货，适合临时注册/验证。" : "Real physical SIM single-use SMS verification, instant automated delivery.",
-    "chatgpt-pro-5x-card": lang === 'zh' ? "低于官方 $100 汇率价！升级 10X 官方正规卡充，卡密可囤 5 天，享 30 天质保。" : "Below official $100 USD rate! Upgraded 10X official card top-up, 5-day stockable key.",
+    "chatgpt-pro-5x-card": lang === 'zh' ? "低于官方 $100 汇率价！升级 10X 官方正规卡充，卡密可囤 5 天，享 30 天质保。" : "Official card top-up for upgraded Pro 10X ($100 tier), 5-day stockable key.",
     "chatgpt-pro-5x-ios": lang === 'zh' ? "iOS 官方内购直充 Pro 10X ($100档)，无需账号密码，秒级到账，享 30 天质保。" : "Official iOS top-up for Pro 10X ($100 tier), passwordless instant delivery with 30-day warranty.",
-    "chatgpt-pro-20x-renew": lang === 'zh' ? "立省 ¥150+！20X-200刀款官方卡充直充自己账号，卡密可囤 5 天，自助秒充。" : "Save ¥150+! 20X ($200 tier) official card top-up to your own account, 5-day stockable key.",
+    "chatgpt-pro-20x-renew": lang === 'zh' ? "立省 ¥150+！20X-200刀款官方卡充直充自己账号，卡密可囤 5 天，自助秒充。" : "Save $14 vs official $200 rate! 20X official card top-up to your own account, 5-day stockable key.",
     "chatgpt-pro-20x-ios": lang === 'zh' ? "20X-200刀款 iOS 官方正规内购直充，低于官方美元直充价，秒充秒到账，质保 30 天。" : "Official iOS in-app top-up for Pro 20X ($200 tier), instant activation with 30-day warranty.",
-    "chatgpt-pro-25x-500": lang === 'zh' ? "立省 ¥175+！全新升级 50X-500刀顶配官方卡充，直充自己账号，享 30 天全程质保。" : "Save ¥175+! Upgraded 50X ($500 tier) official card top-up with 30-day full warranty.",
+    "chatgpt-pro-25x-500": lang === 'zh' ? "立省 ¥250+！全新升级 50X-500刀顶配官方卡充，直充自己账号，享 30 天全程质保。" : "Save $18 vs official $500 rate! Upgraded 50X official card top-up with 30-day full warranty.",
     "chatgpt-pro-50x-ios": lang === 'zh' ? "50X-500刀顶配 iOS 官方正规内购直充，免海外信用卡风控，秒充到账，质保 30 天。" : "Official iOS top-up for flagship 50X ($500 tier), instant delivery with 30-day warranty.",
     "codex-credits-250": lang === 'zh' ? "直充 250 点数额度到自己账号（非 API 余额），充值立即到账，需账号已有有效付费订阅。" : "Adds 250 Codex credits instantly (not API balance). Active paid subscription required.",
     "codex-credits-500": lang === 'zh' ? "直充 500 点数额度到自己账号，突破周限额首选加餐包，充值立即到账（需有效订阅）。" : "Adds 500 Codex credits instantly to extend coding limits (active paid subscription required).",
@@ -1032,38 +1032,38 @@ export default function HomePage({ dict, products, guides, lang, refCode }: { di
             {(lang === 'zh'
               ? [
                   {
-                    q: "ChatGPT Plus 的 ¥85、¥129、¥145、¥169 四款怎么选？",
-                    a: "追求极致性价比或备用号选【¥85 菲区半价成品号】；已有 Gmail 个人免费号想充自己号选【¥129 菲区官方卡充】（可囤5天，低于官方 $20 原价）；需要 iOS 通道选【¥145 iOS 官方秒充】（可囤3天）；想要高权重满周老号开箱即用选【¥169 独享老号成品号】。"
+                    q: "ChatGPT Plus 的 ¥85、¥129、¥145、¥165 四款怎么选？",
+                    a: "追求极致性价比或备用号选【¥85 菲区半价成品号】；已有 Gmail 个人免费号想充自己号选【¥129 菲区官方卡充】（可囤5天，低于官方 $20 原价）；需要 iOS 通道选【¥145 iOS 官方秒充】（可囤3天）；想要高权重满周老号开箱即用选【¥165 独享老号成品号】。"
                   },
                   {
                     q: "ChatGPT Pro 10X / 20X / 50X 和 Codex 点数怎么选？",
-                    a: "【Pro 10X (¥709卡充 / ¥719 iOS / ¥788成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1420 iOS / ¥1250成品号)】对应官方 $200 档，低于官网直充价；【Pro 50X (¥3399卡充 / ¥3560 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
+                    a: "【Pro 10X (¥705卡充 / ¥719 iOS / ¥769成品号)】对应官方 $100 档；【Pro 20X (¥1300卡充 / ¥1430 iOS / ¥1210成品号)】对应官方 $200 档，低于官网直充价；【Pro 50X (¥3370卡充 / ¥3580 iOS)】对应官方 $500 顶配档；已订阅用户若触发 Codex 周限额，可直接选购【Codex 250/500/1000/2500 点数包】立即到账加餐。"
                   },
                   {
                     q: "Claude MAX 5X 过K成品号 (¥1450) 和 KYC / 门户验证服务怎么选？",
                     a: "直接上车已过验证的独享账号选【Claude MAX 5X 过K成品号 (¥1450)】，现买现做 24 小时内交付，保障首登与订阅；已有自己的 Claude 账号触发验证选【KYC 验证 (¥145)】或【门户验证 (¥279)】，UU 远程一对一协助，验证失败或过程中封号全额退款。"
                   },
                   {
-                    q: "Gemini Pro (¥145) 与 Gemini Ultra 5X (¥789) 怎么选？",
-                    a: "两款均为 iOS 官方正规直充自己 Google 账号并享订阅质保：【Gemini Pro (¥145)】1:1 持平官方 $19.99 档，适合日常对话与 2TB 云存；【Gemini Ultra 5X (¥789)】对应官方 $99.99/月高阶档，含 5 倍 Pro 算力与 20TB 云存。"
+                    q: "Gemini Pro (¥139) 与 Gemini Ultra 5X (¥759) / 20X (¥1530) 怎么选？",
+                    a: "三款均为 iOS 官方正规直充自己 Google 账号并享订阅质保：【Gemini Pro (¥139)】低于官方 $19.99 档，适合日常对话与 2TB 云存；【Gemini Ultra 5X (¥759)】含 5 倍 Pro 算力与 20TB 云存；【Gemini Ultra 20X (¥1530)】含 20 倍顶配算力与 30TB 云存。"
                   }
                 ]
               : [
                   {
-                    q: "How to choose between ChatGPT Plus ¥85, ¥129, ¥145, and ¥169?",
-                    a: "Pick ¥85 (PH Ready Account) for the lowest-cost turnkey access; ¥129 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; ¥145 (iOS Top-up, 3-day stockable); or ¥169 for a 1+ week aged ready account."
+                    q: "How to choose between ChatGPT Plus $13, $19, $21, and $24?",
+                    a: "Pick $13 (PH Ready Account, save $7 vs $20) for the lowest-cost turnkey access; $19 (PH Card Top-up, 5-day stockable) to recharge your own Gmail below $20 USD; $21 (iOS Top-up, 3-day stockable); or $24 for a 1+ week aged ready account."
                   },
                   {
                     q: "How do ChatGPT Pro 10X, 20X, 50X, and Codex Credits compare?",
-                    a: "Pro 10X (¥709 card / ¥719 iOS / ¥788 ready) is the $100 tier; Pro 20X (¥1300 card / ¥1420 iOS / ¥1250 ready) is the $200 tier; Pro 50X (¥3399 card / ¥3560 iOS) is the $500 flagship. Paid subscribers hitting coding caps can add Codex 250–2500 credit packs instantly."
+                    a: "Pro 10X ($101 card / $103 iOS / $110 ready) is the $100 tier; Pro 20X ($186 card / $205 iOS / $173 ready — save up to $27 vs $200) is the $200 tier; Pro 50X ($482 card — save $18 / $512 iOS) is the $500 flagship. Paid subscribers can also add Codex 250–2500 credit packs ($15–$113) instantly."
                   },
                   {
-                    q: "How do Claude MAX 5X KYC Ready Account (¥1450) and KYC/Portal Verification work?",
-                    a: "Claude MAX 5X KYC Ready Account (¥1450) is made-to-order and delivered within 24h with first-login + sub warranty. For existing accounts needing verification, choose KYC (¥145) or Portal (¥279) via UU Remote with full refund on failure."
+                    q: "How do Claude MAX 5X KYC Ready Account ($208) and KYC/Portal Verification work?",
+                    a: "Claude MAX 5X KYC Ready Account ($208) is made-to-order and delivered within 24h with first-login + sub warranty. For existing accounts needing verification, choose KYC ($21) or Portal ($40) via UU Remote with full refund on failure."
                   },
                   {
-                    q: "Gemini Pro (¥145) vs Gemini Ultra 5X (¥789)?",
-                    a: "Both are official iOS direct top-ups to your own Google account with subscription warranty: Gemini Pro (¥145) matches the $19.99/mo tier with 2TB storage, while Gemini Ultra 5X (¥789) unlocks 5x Pro quota and 20TB storage."
+                    q: "Gemini Pro ($20) vs Gemini Ultra 5X ($109) / 20X ($219)?",
+                    a: "All three are official iOS direct top-ups to your own Google account with subscription warranty: Gemini Pro ($20) matches $19.99/mo with 2TB storage; Ultra 5X ($109) unlocks 5x quota + 20TB; Ultra 20X ($219) unlocks 20x flagship compute + 30TB."
                   }
                 ]
             ).map(faq => (
