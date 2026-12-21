@@ -84,6 +84,8 @@ const UPSTREAM_SKU_TO_LOCAL_ID = {
   16: 'chatgpt-pro-20x-ready',
   17: 'gemini-pro-ios',
   18: 'gemini-ultra-5x-ios',
+  19: 'gemini-ultra-20x-ios',
+  20: 'chatgpt-sms-once',
 }
 
 /**
@@ -106,6 +108,7 @@ const DEFAULT_ACTIVE_ORDER = {
   'codex-credits-500': 14,
   'codex-credits-1000': 15,
   'codex-credits-2500': 16,
+  'chatgpt-sms-once': 17,
   'claude-pro-ios': 18,
   'grok-plus': 21,
   'grok-premium': 22,
@@ -118,12 +121,11 @@ const DEFAULT_ACTIVE_ORDER = {
 
 /**
  * Only these local SKUs are controlled by Bei-Bei's auto-delivery Shop API.
- * Manual/assisted SKUs (claude-max-5x-ready, claude-kyc-verify, claude-portal-verify,
- * chatgpt-sms-once) are never hidden or overwritten by this script.
+ * Manual/assisted SKUs (claude-max-5x-ready, claude-kyc-verify, claude-portal-verify)
+ * are never hidden or overwritten by this script.
  */
 const API_MANAGED_LOCAL_IDS = new Set([
   ...Object.values(UPSTREAM_SKU_TO_LOCAL_ID),
-  'gemini-ultra-20x-ios',
   'claude-pro-ios',
   'grok-plus',
   'grok-premium',
@@ -206,6 +208,7 @@ function matchLocalIdByTitle(title) {
     if (t.includes('250')) return 'codex-credits-250'
   }
   if (t.includes('chatgpt') || t.includes('gpt')) {
+    if (t.includes('接码') && (t.includes('一次') || t.includes('短效'))) return 'chatgpt-sms-once'
     if (t.includes('50x') || t.includes('500')) return t.includes('ios') ? 'chatgpt-pro-50x-ios' : 'chatgpt-pro-25x-500'
     if (t.includes('20x') || t.includes('200')) {
       if (t.includes('成品号')) return 'chatgpt-pro-20x-ready'
@@ -253,6 +256,7 @@ function computeRetailPrice(localId, vipCost) {
   if (localId === 'chatgpt-pro-20x-renew') {
     return vipCost <= 1140 ? 1300 : roundToCleanRetailPrice(vipCost * 1.14)
   }
+  if (vipCost < 20) return Math.max(9, Math.ceil(vipCost + 6))
   if (vipCost < 100) return roundToCleanRetailPrice(Math.max(vipCost + 15, vipCost * 1.2))
   if (vipCost < 500) return roundToCleanRetailPrice(vipCost * 1.16)
   if (vipCost < 1000) return roundToCleanRetailPrice(vipCost * 1.15)
@@ -277,9 +281,14 @@ function parseEntries(rawItems) {
         if (skuId === null) continue
         const skuTitle = extractTitle(sku.title ?? sku.name) || productTitle
         if (isExcluded(skuTitle, category)) continue
-        const vipCost = parseNumber(sku.member_price ?? sku.upstream_price ?? sku.unit_price ?? sku.price ?? item.price)
-        const stock = parseNumber(sku.stock ?? sku.available_stock ?? sku.inventory ?? sku.stock_count ?? item.stock) ?? 0
-        const active = productActive && sku.is_active !== false && sku.status !== 'inactive' && sku.status !== 'off' && stock > 0
+        const vipCost = parseNumber(
+          sku.price_amount ?? sku.member_price ?? sku.upstream_price ?? sku.unit_price ?? sku.price ?? item.price_amount ?? item.price
+        )
+        const stock = parseNumber(
+          sku.stock_quantity ?? sku.stock ?? sku.available_stock ?? sku.inventory ?? sku.stock_count ?? item.stock_quantity ?? item.stock
+        ) ?? 0
+        const statusOk = sku.stock_status !== 'out_of_stock' && sku.stock_status !== 'sold_out'
+        const active = productActive && sku.is_active !== false && sku.status !== 'inactive' && sku.status !== 'off' && statusOk && stock > 0
         if (vipCost !== null && vipCost > 0) {
           results.push({ skuId, title: skuTitle, vipCost, stock: active ? stock : 0, active })
         }
@@ -287,9 +296,14 @@ function parseEntries(rawItems) {
     } else {
       const skuId = parseNumber(item.sku_id ?? item.default_sku_id ?? item.id)
       if (skuId === null) continue
-      const vipCost = parseNumber(item.member_price ?? item.upstream_price ?? item.unit_price ?? item.price)
-      const stock = parseNumber(item.stock ?? item.available_stock ?? item.inventory ?? item.stock_count) ?? 0
-      const active = productActive && stock > 0
+      const vipCost = parseNumber(
+        item.price_amount ?? item.member_price ?? item.upstream_price ?? item.unit_price ?? item.price
+      )
+      const stock = parseNumber(
+        item.stock_quantity ?? item.stock ?? item.available_stock ?? item.inventory ?? item.stock_count
+      ) ?? 0
+      const statusOk = item.stock_status !== 'out_of_stock' && item.stock_status !== 'sold_out'
+      const active = productActive && statusOk && stock > 0
       if (vipCost !== null && vipCost > 0) {
         results.push({ skuId, title: productTitle, vipCost, stock: active ? stock : 0, active })
       }
