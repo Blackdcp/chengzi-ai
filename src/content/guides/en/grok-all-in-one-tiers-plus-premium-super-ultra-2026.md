@@ -1,13 +1,13 @@
 ---
-title: "xAI Grok All-in-One 4 Tiers Explained: Plus (¥75), Premium (¥129), Super (¥399) & Ultra (¥799) Guide"
-description: "Complete breakdown of xAI's new all-in-one Grok subscription tiers on Orange AI: Grok Plus (¥75), Premium (¥129), Super (¥399), and Flagship Ultra (¥799), including 50% promo eligibility rules."
+title: "xAI Grok All-in-One 4 Tiers Explained: Plus (¥75), Premium (¥129), Super (¥399) & Ultra ($139) Guide"
+description: "Complete breakdown of xAI's new all-in-one Grok subscription tiers on Orange AI: Grok Plus (¥75), Premium (¥129), Super (¥399), and Flagship Ultra ($139), including 50% promo eligibility rules."
 date: "2026-10-14"
-lastModified: "2026-10-14T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
-# xAI Grok All-in-One 4 Tiers Explained: Plus (¥75), Premium (¥129), Super (¥399) & Ultra (¥799) Guide
+# xAI Grok All-in-One 4 Tiers Explained: Plus (¥75), Premium (¥129), Super (¥399) & Ultra ($139) Guide
 
-Powered by xAI's 100,000-GPU Colossus supercluster, the Grok subscription lineup now uses a unified **All-in-One Official Card Top-up system** supporting **Web, iOS, and Android** simultaneously across four tiers: **Plus (¥75), Premium (¥129), Super (¥399), and Ultra (¥799)**.
+Powered by xAI's 100,000-GPU Colossus supercluster, the Grok subscription lineup now uses a unified **All-in-One Official Card Top-up system** supporting **Web, iOS, and Android** simultaneously across four tiers: **Plus (¥75), Premium (¥129), Super (¥399), and Ultra ($139)**.
 
 ---
 
@@ -18,7 +18,7 @@ Powered by xAI's 100,000-GPU Colossus supercluster, the Grok subscription lineup
 | **[Grok Plus 1-Month](/en/products/grok-plus)** | **¥75** | Official Card Top-up | Free Tier (No active plan) | Entry-level real-time X search & chat |
 | **[Grok Premium 1-Month](/en/products/grok-premium)** | **¥129** | 1-3m Self-Service CDK | Free Tier + 50% Promo Eligible | Content creators & social trend tracking |
 | **[Grok Super 1-Month](/en/products/grok-super-cdk)** | **¥399** | 1-3m Self-Service CDK | Free Tier + 50% Promo Eligible | DeepSearch, Think reasoning & crypto alpha |
-| **[Grok Ultra 1-Month](/en/products/grok-ultra)** | **¥799** | 1-3m Self-Service CDK | Free Tier + 50% Promo Eligible | Maximum xAI compute priority & quant research |
+| **[Grok Ultra 1-Month](/en/products/grok-ultra)** | **$139** | 1-3m Self-Service CDK | Free Tier + 50% Promo Eligible | Maximum xAI compute priority & quant research |
 
 ---
 

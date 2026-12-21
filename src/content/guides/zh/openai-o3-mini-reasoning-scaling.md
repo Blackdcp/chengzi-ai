@@ -2,7 +2,7 @@
 title: "OpenAI o3-mini 推理模型极限实测：百倍测试时算力（Test-Time Compute）调优指南"
 description: "全面评测 OpenAI o3-mini 在数学、算法竞赛与工程代码上的测试时算力扩展规律（Inference Scaling Laws）。深入探讨 reasoning_effort 参数调优、低成本高准确率调度策略，以及生产环境最佳实践。"
 date: "2026-09-11"
-lastModified: "2026-09-11T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI o3-mini 推理模型极限实测：百倍测试时算力（Test-Time Compute）调优指南
@@ -93,7 +93,7 @@ lastModified: "2026-09-11T08:00:00.000Z"
 2. **动态分发执行层**：
    - 简单文本转换与常规 CRUD 逻辑 $ightarrow$ 走标准模式或 ChatGPT Plus / 基础 API；
    - 中等逻辑排错与业务代码生成 $ightarrow$ 走 `o3-mini (medium)`；
-   - 涉及核心资损、精密算法设计与系统级架构 $ightarrow$ 直接路由至 **ChatGPT Pro 20X / Pro 5X** 顶配算力。
+   - 涉及核心资损、精密算法设计与系统级架构 $ightarrow$ 直接路由至 **ChatGPT Pro 20X / Pro 10X** 顶配算力。
 
 ---
 
@@ -104,7 +104,7 @@ lastModified: "2026-09-11T08:00:00.000Z"
 **橙子 AI** 为您提供全网最具性价比的正规账号与充值解决方案：
 
 - 👑 **[ChatGPT Pro 20X 月卡 在期卡充续费 (¥1300)](/zh/products/chatgpt-pro-20x-renew)**：降价至 1300 元！尊享 20 倍顶配深度推理算力，无并发排队，学术科研与重度极客终极神器。
-- 🚀 **[ChatGPT Pro 5X 官方正规卡充 (¥688)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1/o3 深度推理，秒充极速到账。
-- ⚡ **[ChatGPT Plus 月卡 菲区官方正规卡充 (¥125)](/zh/products/chatgpt-plus-ph)**：高性价比首选，支持 5 天可囤，秒充开通官方 Plus 完整权益。
+- 🚀 **[ChatGPT Pro 10X 官方正规卡充 (¥705)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1/o3 深度推理，秒充极速到账。
+- ⚡ **[ChatGPT Plus 月卡 菲区官方正规卡充 (¥129)](/zh/products/chatgpt-plus-ph)**：高性价比首选，支持 5 天可囤，秒充开通官方 Plus 完整权益。
 - 🌟 **[Claude MAX 20X / 5X 官方秒充 (¥999起)](/zh/products/claude-max-5x-ios)**：顶配 Claude 官方算力，畅享 3.7 Sonnet 混合长链推演。
 - 🔥 **[Grok Super / Heavy 月卡 (¥399起)](/zh/products/grok-super-cdk)**：直通马斯克 xAI 十万卡集群，全端可用，30天全额订阅质保。

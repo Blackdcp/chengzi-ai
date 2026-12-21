@@ -37,5 +37,5 @@ date: "2026-07-03"
 
 相关入口：
 
-- [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready-account)
-- [ChatGPT Plus 自有账号续费](/zh/products/chatgpt-plus-renewal)
+- [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready)
+- [ChatGPT Plus 自有账号续费](/zh/products/chatgpt-plus-ios)

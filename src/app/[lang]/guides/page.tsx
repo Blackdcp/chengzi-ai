@@ -26,8 +26,12 @@ const categoriesByLanguage: Record<GuideLanguage, GuideCategory[]> = {
     {
       id: 'accounts',
       title: 'AI 账号购买与续费',
-      description: 'Google Gemini 4 / Pro / Ultra 5X & 20X 谷歌官方充值、Antigravity 反重力扩容，以及 ChatGPT Plus / Pro 购买与续费指南。',
+      description: '2027 AI 会员省钱总表、ChatGPT Pro 10X/20X/50X、Claude KYC/门户验证与 MAX 5X，以及 Google Gemini Pro / Ultra 5X & 20X iOS 官方直充指南。',
       slugs: [
+        '2027-ai-subscription-money-saving-buyer-guide',
+        'chatgpt-pro-10x-20x-50x-comparison-buying-guide-2026',
+        'claude-kyc-portal-verification-and-max-5x-guide-2026',
+        'google-gemini-pro-vs-ultra-5x-20x-ios-topup-guide-2026',
         'google-gemini-4-pro-ultra-recharge-guide-2026',
         'google-antigravity-gemini-4-pro-ultra-quota-recharge-guide',
         'buy-chatgpt-plus-account-guide',
@@ -39,9 +43,10 @@ const categoriesByLanguage: Record<GuideLanguage, GuideCategory[]> = {
     },
     {
       id: 'ai-coding',
-      title: 'AI Coding 工具配置',
-      description: 'Cursor、Claude Code、Cline、Continue.dev 等开发工具的 API Base URL 和 Key 配置。',
+      title: 'AI Coding 工具配置与额度扩容',
+      description: 'OpenAI Codex 额外点数额度充值，以及 Cursor、Claude Code、Cline、Continue.dev 等开发工具配置指南。',
       slugs: [
+        'openai-codex-extra-credits-topup-guide-2026',
         'cursor-api-base-url-setup',
         'claude-code-base-url-setup',
         'cline-openai-compatible-api-setup',
@@ -74,8 +79,12 @@ const categoriesByLanguage: Record<GuideLanguage, GuideCategory[]> = {
     {
       id: 'accounts',
       title: 'AI Account Buying and Renewal',
-      description: 'Google Gemini 4 / Pro / Ultra 5X & 20X direct top-ups, Antigravity quota upgrades, and ChatGPT Plus / Pro buying guides.',
+      description: '2027 AI subscription money-saving guide, ChatGPT Pro 10X/20X/50X, Claude KYC/Portal Verification & MAX 5X, and Google Gemini Pro / Ultra 5X & 20X official iOS top-ups.',
       slugs: [
+        '2027-ai-subscription-money-saving-buyer-guide',
+        'chatgpt-pro-10x-20x-50x-comparison-buying-guide-2026',
+        'claude-kyc-portal-verification-and-max-5x-guide-2026',
+        'google-gemini-pro-vs-ultra-5x-20x-ios-topup-guide-2026',
         'google-gemini-4-pro-ultra-recharge-guide-2026',
         'google-antigravity-gemini-4-pro-ultra-quota-recharge-guide',
         'buy-chatgpt-plus-account-guide',
@@ -87,9 +96,10 @@ const categoriesByLanguage: Record<GuideLanguage, GuideCategory[]> = {
     },
     {
       id: 'ai-coding',
-      title: 'AI Coding Tool Setup',
-      description: 'API Base URL and key setup for Cursor, Claude Code, Cline, Continue.dev, and similar tools.',
+      title: 'AI Coding Tool Setup & Quota Top-Ups',
+      description: 'OpenAI Codex Extra Credits top-ups, plus API Base URL and key setup for Cursor, Claude Code, Cline, Continue.dev, and similar tools.',
       slugs: [
+        'openai-codex-extra-credits-topup-guide-2026',
         'cursor-api-base-url-setup',
         'claude-code-base-url-setup',
         'cline-openai-compatible-api-setup',

@@ -12,6 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: "zh
     : "把橙子 AI 邀请链接生成可下载的邀请卡片。";
 
   return {
+    metadataBase: new URL("https://cheng-zi-ai.com"),
     title,
     description,
     robots: {

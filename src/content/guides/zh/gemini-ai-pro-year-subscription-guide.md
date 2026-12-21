@@ -23,4 +23,4 @@ Gemini AI Pro 适合已经在 Google 生态里工作，并希望获得较长周�
 
 橙子 AI 不会保存您的账户信息。若订阅过程中需要临时信息，仅用于当次处理。
 
-产品入口：[Gemini AI Pro 会员直充含绑卡](/zh/products/gemini-pro-year-account)
+产品入口：[Gemini AI Pro 会员直充含绑卡](/zh/products/gemini-pro-ios)

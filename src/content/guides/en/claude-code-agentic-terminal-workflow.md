@@ -2,7 +2,7 @@
 title: "Claude Code Terminal Agent Workflow: From CLI to Multi-File Autonomous Refactoring"
 description: "A comprehensive deep dive into Anthropic's official terminal-native coding agent, Claude Code. Explore its CLI interaction model, autonomous agent decision loop, permission sandboxing, and real-world multi-file code refactoring workflows."
 date: "2026-09-09"
-lastModified: "2026-09-09T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # Claude Code Terminal Agent Workflow: From CLI to Multi-File Autonomous Refactoring
@@ -96,8 +96,8 @@ Autonomous agents consume immense token volumes. Standard free or entry-tier acc
 
 **Chengzi AI** provides verified official subscription accounts with full 30-day warranty:
 
-- 👑 **[ChatGPT Pro 20X Renewal (¥1300)](/en/products/chatgpt-pro-20x-renew)**: Newly discounted! Uncapped official 20X reasoning compute for top-tier research and engineering.
-- 🚀 **[ChatGPT Pro 5X Card Top-Up (¥688)](/en/products/chatgpt-pro-5x-card)**: 5X official quota with full o1 reasoning power, instant delivery.
+- 👑 **[ChatGPT Pro 20X Renewal ($186)](/en/products/chatgpt-pro-20x-renew)**: Newly discounted! Uncapped official 20X reasoning compute for top-tier research and engineering.
+- 🚀 **[ChatGPT Pro 10X Card Top-Up ($101)](/en/products/chatgpt-pro-5x-card)**: 5X official quota with full o1 reasoning power, instant delivery.
 - ⚡ **[Claude MAX 20X Official Top-Up (¥2600)](/en/products/claude-max-20x-ios)**: Uncapped 20X Claude capacity for massive terminal agent tasks.
 - ⚡ **[Claude MAX 5X Official Top-Up (¥999)](/en/products/claude-max-5x-ios)**: 5X capacity for power coders, backed by 30-day subscription warranty.
 - 🌟 **[Claude Pro 1-Month Top-Up (¥159)](/en/products/claude-pro-ios)**: Budget-friendly gateway to Claude 3.7 Sonnet hybrid reasoning.

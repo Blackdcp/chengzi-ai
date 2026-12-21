@@ -23,10 +23,10 @@ date: "2026-07-03"
 
 ## 产品入口
 
-- [ChatGPT Plus 国内直连月卡](/zh/products/chatgpt-plus-monthly-code)
-- [ChatGPT Plus 自有账号续费](/zh/products/chatgpt-plus-renewal)
-- [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready-account)
-- [ChatGPT Pro 20X 秒冲月卡](/zh/products/chatgpt-pro-20x-fast)
+- [ChatGPT Plus 国内直连月卡](/zh/products/chatgpt-plus-ph)
+- [ChatGPT Plus 自有账号续费](/zh/products/chatgpt-plus-ios)
+- [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready)
+- [ChatGPT Pro 20X 秒冲月卡](/zh/products/chatgpt-pro-20x-renew)
 
 ## 常见误区
 

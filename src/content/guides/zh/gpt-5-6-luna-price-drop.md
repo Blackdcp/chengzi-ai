@@ -77,9 +77,9 @@ GPT-5.6 Luna 采用了极其先进的稀疏激活（Sparse Activation）MoE 架�
 如果你不想折腾复杂的 API 绑定、信用卡支付和网络环境设置，我们为你提供最省心的高级 AI 账号服务，让你一步到位站在 AI 时代的最前沿：
 
 - **🚀 想要最全面、最正统的 OpenAI 顶级体验？**
-  我们提供稳定可靠的 [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready-account)。免去一切注册烦恼，直接畅享 GPT-5.6 Luna 的极致性能、原生语音对话、高级数据分析和 DALL-E 3 绘画能力。不用担心风控封号，即买即用，立刻解锁你的生产力外挂。
+  我们提供稳定可靠的 [ChatGPT Plus 成品号](/zh/products/chatgpt-plus-ready)。免去一切注册烦恼，直接畅享 GPT-5.6 Luna 的极致性能、原生语音对话、高级数据分析和 DALL-E 3 绘画能力。不用担心风控封号，即买即用，立刻解锁你的生产力外挂。
 
 - **🌟 想要探索多模态的极限？**
-  尝试一下 Google 最强的 [Gemini Pro 高级账号](/zh/products/gemini-pro-year-account)。它在处理超大文件、超长视频的原生理解上有着独特的优势，与 GPT 形成完美的互补。
+  尝试一下 Google 最强的 [Gemini Pro 高级账号](/zh/products/gemini-pro-ios)。它在处理超大文件、超长视频的原生理解上有着独特的优势，与 GPT 形成完美的互补。
 
 在这个 AI 进化的关键节点，掌握并熟练使用最先进的 AI 工具，是你在这个时代不被淘汰的唯一通行证。赶快行动起来，加入 AI 算力平权时代的红利狂欢吧！

@@ -2,6 +2,7 @@
 title: "ChatGPT Plus Without VPN: Direct-Connect Guide"
 description: "Understand what a ChatGPT Plus direct-connect monthly pass is for, who should consider it, and what to check before buying."
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 Some users want ChatGPT Plus access without handling extra network or payment steps. A direct-connect monthly pass is designed for short-term, lower-friction usage.
@@ -19,7 +20,7 @@ Some users want ChatGPT Plus access without handling extra network or payment st
 - You need very heavy usage for AI coding or deep research.
 - You need API access for Cursor, Cline, Claude Code, or ChatBox.
 
-For high-concurrency coding and heavy research, check the [ChatGPT Pro 5X Official Recharge](/en/products/chatgpt-pro-5x).
+For high-concurrency coding and heavy research, check the [ChatGPT Pro 10X Official Recharge](/en/products/chatgpt-pro-5x-card).
 
 ## Checklist before buying
 
@@ -28,4 +29,4 @@ For high-concurrency coding and heavy research, check the [ChatGPT Pro 5X Offici
 3. Know whether you need Plus, Pro, or API credits.
 4. Keep the order ID after payment.
 
-Product page: [ChatGPT Plus monthly pass](/en/products/chatgpt-plus-monthly-code)
+Product page: [ChatGPT Plus monthly pass](/en/products/chatgpt-plus-ph)

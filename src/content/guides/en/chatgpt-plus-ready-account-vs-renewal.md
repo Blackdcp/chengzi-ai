@@ -2,6 +2,7 @@
 title: "ChatGPT Plus Ready Account vs Renewal Guide"
 description: "Compare ChatGPT Plus ready accounts and personal account renewal, including who each option is for and what to avoid."
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 Ready account and renewal solve different problems. Choosing the wrong one usually causes delivery delays or support questions.
@@ -37,5 +38,5 @@ Neither is universally better. The safe choice is the one that matches your acco
 
 Relevant pages:
 
-- [Ready account](/en/products/chatgpt-plus-ready-account)
-- [Personal account renewal](/en/products/chatgpt-plus-renewal)
+- [Ready account](/en/products/chatgpt-plus-ready)
+- [Personal account renewal](/en/products/chatgpt-plus-ios)

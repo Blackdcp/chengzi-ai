@@ -49,7 +49,7 @@ lastModified: "2026-08-23T08:00:00.000Z"
 
 如果您不仅需要低成本高并发，还需要最强大的通用推理与多模态生成能力，橙子 AI 为您提供全方位官方正规账号解决方案：
 
-- 💎 **[Gemini AI Pro 会员直充服务](/zh/products/gemini-pro-direct)**：含正规国际信用卡绑卡，一键解锁 Google 最强 200 万上下文与 Ultra 多模态能力。
-- 🚀 **[ChatGPT Pro 5X 官方秒充 (¥860)](/zh/products/chatgpt-pro-5x)**：iOS 官方渠道秒级充值，畅享 5 倍算力扩容与 o1 满血深度推理。
-- 👑 **[ChatGPT Pro 20X 旗舰版](/zh/products/chatgpt-pro-20x)**：200 刀顶配无限制算力，团队科研首选。
-- 🔥 **[Grok-Super 3 个月订阅卡密](/zh/products/grok-super-90d)**：马斯克 xAI 超级算力集群直接订阅。
+- 💎 **[Gemini AI Pro 会员直充服务](/zh/products/gemini-pro-ios)**：含正规国际信用卡绑卡，一键解锁 Google 最强 200 万上下文与 Ultra 多模态能力。
+- 🚀 **[ChatGPT Pro 10X 官方卡充 (¥705)](/zh/products/chatgpt-pro-5x-card)**：iOS 官方渠道秒级充值，畅享 5 倍算力扩容与 o1 满血深度推理。
+- 👑 **[ChatGPT Pro 20X 旗舰版](/zh/products/chatgpt-pro-20x-renew)**：200 刀顶配无限制算力，团队科研首选。
+- 🔥 **[Grok-Super 3 个月订阅卡密](/zh/products)**：马斯克 xAI 超级算力集群直接订阅。

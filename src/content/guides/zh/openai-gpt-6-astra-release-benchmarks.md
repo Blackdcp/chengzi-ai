@@ -1,8 +1,8 @@
 ---
 title: "OpenAI GPT-6 Astra 重磅发布：ARC-AGI-3 获 99.9% 满分与网络防御模型评测"
-description: "深度解构 2026 年 9 月 3 日 OpenAI 突发发布的全新下一代旗舰模型 GPT-6 Astra。全面评测其在 ARC-AGI-3 通用智能基准测试与 ExploitBench 网络攻防中的统治级表现，提供 Pro 5X/20X 官方订阅选购建议。"
+description: "深度解构 2026 年 9 月 3 日 OpenAI 突发发布的全新下一代旗舰模型 GPT-6 Astra。全面评测其在 ARC-AGI-3 通用智能基准测试与 ExploitBench 网络攻防中的统治级表现，提供 Pro 10X/20X 官方订阅选购建议。"
 date: "2026-09-03"
-lastModified: "2026-09-03T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI GPT-6 Astra 重磅发布：ARC-AGI-3 获 99.9% 满分与网络防御模型评测
@@ -63,7 +63,7 @@ lastModified: "2026-09-03T08:00:00.000Z"
 
 想要在高强度生产环境中无限制调用 GPT-6 Astra 的满血推理算力？橙子 AI 为您提供稳定高效的官方正规渠道现货：
 
-- 🚀 **[ChatGPT Pro 5X 官方秒充 (¥860)](/zh/products/chatgpt-pro-5x)**：iOS 官方正规渠道秒级充值，畅享 5 倍官方用量与 GPT-6 Astra / o1 满血算力，极速到账。
-- 👑 **[ChatGPT Pro 20X 旗舰版 (¥1400)](/zh/products/chatgpt-pro-20x)**：200 刀顶配无限制算力天花板，重度极客与工程团队主力工作站。
-- ⚡ **[Gemini Pro 会员直充](/zh/products/gemini-pro-direct)**：含正规国际信用卡绑卡，解锁 Google 最强 200 万超大上下文。
-- 🔥 **[Grok-Super 3 个月订阅](/zh/products/grok-super-90d)**：马斯克 xAI 强劲万卡集群支撑，直通实时联网大模型。
+- 🚀 **[ChatGPT Pro 10X 官方卡充 (¥705)](/zh/products/chatgpt-pro-5x-card)**：iOS 官方正规渠道秒级充值，畅享 5 倍官方用量与 GPT-6 Astra / o1 满血算力，极速到账。
+- 👑 **[ChatGPT Pro 20X 官方卡充 (¥1300)](/zh/products/chatgpt-pro-20x-renew)**：200 刀顶配无限制算力天花板，重度极客与工程团队主力工作站。
+- ⚡ **[Gemini Pro 会员直充](/zh/products/gemini-pro-ios)**：含正规国际信用卡绑卡，解锁 Google 最强 200 万超大上下文。
+- 🔥 **[Grok-Super 3 个月订阅](/zh/products)**：马斯克 xAI 强劲万卡集群支撑，直通实时联网大模型。

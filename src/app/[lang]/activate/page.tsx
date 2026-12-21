@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://cheng-zi-ai.com"),
   robots: {
     index: false,
     follow: false,

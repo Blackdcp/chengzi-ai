@@ -2,7 +2,7 @@
 title: "SuperGrok Heavy $300 Tier Deep Dive: 100k Colossus Cluster & Real-Time Intelligence"
 description: "An architectural evaluation of xAI's flagship $300/month tier, SuperGrok Heavy. Powered by the 100,000 liquid-cooled GPU Colossus supercluster, examine its real-time reasoning, quantitative macro analysis, and unfiltered deduction capabilities."
 date: "2026-09-15"
-lastModified: "2026-09-15T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # SuperGrok Heavy $300 Tier Deep Dive: 100k Colossus Cluster & Real-Time Intelligence
@@ -46,7 +46,7 @@ Standard Grok Super (approx. $20–$30/mo) caters to daily coding and knowledge 
 | Benchmark / Metric | SuperGrok Heavy ($300 Tier) | ChatGPT Pro 20X ($200 Tier) | Claude MAX 20X ($200 Tier) |
 | :--- | :--- | :--- | :--- |
 | **Underlying Infrastructure** | xAI / Colossus 100k GPU Cluster | OpenAI / Azure & Jalapeño 3nm | Anthropic / AWS Trainium Fabrics |
-| **Chengzi AI Pricing** | **¥2800 (Full 30-Day Warranty)** | **¥1300 (Active Renewal Promo)** | **¥2600 (Official Top-Up)** |
+| **Chengzi AI Pricing** | **¥2800 (Full 30-Day Warranty)** | **$186 (Active Renewal Promo)** | **¥2600 (Official Top-Up)** |
 | **Real-Time Event Synthesis** | **★★★★★ (Unmatched Global Sync)** | ★★★★☆ (Bing Search Engine) | ★★★☆☆ (Static Code & Text Focus) |
 | **Formal Logic & Algorithmic Math** | ★★★★☆ | **★★★★★ (o1/o3 Gold Standard)** | ★★★★☆ |
 | **Large-Scale SWE Refactoring** | ★★★★☆ | ★★★★☆ | **★★★★★ (Claude 3.7 Mastery)** |
@@ -78,7 +78,7 @@ For mission-critical intelligence gathering and frontier engineering, maintainin
 
 - 🔥 **[SuperGrok Heavy 1-Month Top-Up / Ready Account (¥2800)](/en/products/grok-heavy-300)**: xAI's flagship $300 tier. Supports existing accounts or dedicated ready accounts, hand-crafted with 30-day warranty.
 - 🌟 **[Grok Super 1-Month Official iOS CDK (¥399)](/en/products/grok-super-cdk)**: Cost-effective access to xAI compute across Web, iOS, and Android.
-- 👑 **[ChatGPT Pro 20X Renewal (¥1300)](/en/products/chatgpt-pro-20x-renew)**: Massive price reduction to ¥1300! 20X compute limit for uninterrupted research and heavy-duty development.
-- 🚀 **[ChatGPT Pro 5X Card Top-Up (¥688)](/en/products/chatgpt-pro-5x-card)**: 5X official quota and o1/o3 reasoning power, instant delivery.
+- 👑 **[ChatGPT Pro 20X Renewal ($186)](/en/products/chatgpt-pro-20x-renew)**: Massive price reduction to $186! 20X compute limit for uninterrupted research and heavy-duty development.
+- 🚀 **[ChatGPT Pro 10X Card Top-Up ($101)](/en/products/chatgpt-pro-5x-card)**: 5X official quota and o1/o3 reasoning power, instant delivery.
 - ⚡ **[Claude MAX 20X Official Top-Up (¥2600)](/en/products/claude-max-20x-ios)**: Uncapped 20X Claude capacity for massive terminal agent tasks.
 - ⚡ **[Claude MAX 5X Official Top-Up (¥999)](/en/products/claude-max-5x-ios)**: 5X capacity for power coders, backed by 30-day subscription warranty.

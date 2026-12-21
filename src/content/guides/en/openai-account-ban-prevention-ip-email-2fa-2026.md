@@ -2,7 +2,7 @@
 title: "2026 OpenAI, Claude & Gemini Account Safety Handbook: Why You Must Avoid Microsoft Emails & Grey-Market Cards"
 description: "Complete technical guide to avoiding account bans across ChatGPT, Claude, Gemini, and Grok in late 2026. Learn why Outlook emails fail, why prior $0 promo accounts get flagged, and how passwordless top-ups protect you."
 date: "2026-10-25"
-lastModified: "2026-10-25T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # 2026 OpenAI, Claude & Gemini Account Safety Handbook: Why You Must Avoid Microsoft Emails & Grey-Market Cards
@@ -15,9 +15,9 @@ In Q4 2026, OpenAI, Anthropic, Google, and xAI tightened their payment fraud and
 
 | Ecosystem & SKUs | High-Risk Actions to Avoid | Safe Standard Operating Procedure |
 | :--- | :--- | :--- |
-| **ChatGPT Recharges**<br>([Plus ¥125](/en/products/chatgpt-plus-ph) / [Pro 5X ¥688](/en/products/chatgpt-pro-5x-card) / [$200 ¥1300](/en/products/chatgpt-pro-20x-renew) / [$500 ¥3280](/en/products/chatgpt-pro-25x-500)) | ❌ Using Outlook/Hotmail/Live emails<br>❌ Recharging accounts with prior $0/black-card history<br>❌ Extracting tokens while in Team workspace | ✅ **Use a clean personal Google Gmail account**<br>✅ Switch back to Personal workspace before recharging<br>✅ Use **[¥15 US Physical SIM Verify](/en/products/chatgpt-sms-verify)** if prompted |
+| **ChatGPT Recharges**<br>([Plus $19](/en/products/chatgpt-plus-ph) / [Pro 10X $101](/en/products/chatgpt-pro-5x-card) / [$200 $186](/en/products/chatgpt-pro-20x-renew) / [$500 $482](/en/products/chatgpt-pro-25x-500)) | ❌ Using Outlook/Hotmail/Live emails<br>❌ Recharging accounts with prior $0/black-card history<br>❌ Extracting tokens while in Team workspace | ✅ **Use a clean personal Google Gmail account**<br>✅ Switch back to Personal workspace before recharging<br>✅ Use **[¥15 US Physical SIM Verify](/en/products/chatgpt-sms-verify)** if prompted |
 | **Claude Passwordless Top-ups**<br>([Pro ¥159](/en/products/claude-pro-ios) / [MAX 5X ¥999](/en/products/claude-max-5x-ios)) | ❌ Sharing passwords for third-party login<br>❌ Recharging MAX 5X on accounts <30 days old | ✅ **Use SK / UID passwordless self-service recharge**<br>✅ Ensure 30+ days age & prior sub history for MAX 5X |
-| **Gemini Pro 18M Account**<br>([¥45 Aged Gmail](/en/products/gemini-pro-18m)) | ❌ Changing password immediately on Day 1 | ✅ **Warm up on fixed US IP for 3–7 days first, then use Change Authenticator** |
+| **Gemini Pro 18M Account**<br>([$20 Aged Gmail](/en/products/gemini-pro-ios)) | ❌ Changing password immediately on Day 1 | ✅ **Warm up on fixed US IP for 3–7 days first, then use Change Authenticator** |
 
 ---
 

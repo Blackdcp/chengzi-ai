@@ -2,7 +2,7 @@
 title: "OpenAI GPT-5.6 Sol Ultrafast Mode: Architecture, Benchmarks & ChatGPT Ads Integration"
 description: "A comprehensive deep dive into OpenAI's GPT-5.6 Sol release in August 2026. Explore the Ultrafast low-latency reasoning architecture, multimodal performance benchmarks, and the rollout of ChatGPT Ads."
 date: "2026-08-26"
-lastModified: "2026-08-26T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI GPT-5.6 Sol Ultrafast Mode: Architecture, Benchmarks & ChatGPT Ads Integration
@@ -61,7 +61,7 @@ Sub-200ms latency enables immediate customer sentiment classification, retrieval
 
 To experience GPT-5.6 Sol with 5x compute capacity and a completely ad-free interface, ChengZi AI offers verified official subscription services:
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1/GPT-5.6 reasoning power and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Pass (¥1400)](/en/products/chatgpt-pro-20x)**: Uncapped compute power for enterprise development.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: Includes official card binding for Google's 2M token flagship model.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: xAI supercomputing power with real-time web access.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1/GPT-5.6 reasoning power and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Pass (¥1400)](/en/products/chatgpt-pro-20x-renew)**: Uncapped compute power for enterprise development.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: Includes official card binding for Google's 2M token flagship model.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: xAI supercomputing power with real-time web access.

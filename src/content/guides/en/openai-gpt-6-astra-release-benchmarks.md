@@ -2,7 +2,7 @@
 title: "OpenAI GPT-6 Astra Deep Dive: ARC-AGI-3 99.9% Benchmark and Cyber-Defense Architecture"
 description: "A comprehensive technical evaluation of OpenAI's GPT-6 Astra released on September 3, 2026. Explore its 99.9% score on ARC-AGI-3, ExploitBench 100% defense score, and custom Jalapeño silicon acceleration."
 date: "2026-09-03"
-lastModified: "2026-09-03T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI GPT-6 Astra Deep Dive: ARC-AGI-3 99.9% Benchmark and Cyber-Defense Architecture
@@ -47,7 +47,7 @@ Traditional reasoning models rely on linear chain-of-thought progression. GPT-6 
 
 ## Recommended Official AI Accounts & Subscriptions
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full GPT-6 Astra / o1 reasoning capabilities and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: The $200 uncapped tier for high-concurrency enterprise development.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: Includes official card binding for Google's 2M token flagship model.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: Direct access to Elon Musk's xAI supercomputing cluster and real-time search.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full GPT-6 Astra / o1 reasoning capabilities and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: The $200 uncapped tier for high-concurrency enterprise development.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: Includes official card binding for Google's 2M token flagship model.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: Direct access to Elon Musk's xAI supercomputing cluster and real-time search.

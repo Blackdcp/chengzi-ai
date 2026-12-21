@@ -2,7 +2,7 @@
 title: "OpenAI o3-mini Reasoning Scaling: The Definitive Guide to Test-Time Compute"
 description: "A comprehensive benchmark and operational guide for OpenAI's o3-mini. Understand test-time compute scaling laws, how to optimize the reasoning_effort parameter, and architectural patterns for cost-effective enterprise deployment."
 date: "2026-09-11"
-lastModified: "2026-09-11T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI o3-mini Reasoning Scaling: The Definitive Guide to Test-Time Compute
@@ -88,8 +88,8 @@ Whether operating high-throughput o3-mini pipelines or accessing full-scale flag
 
 **Chengzi AI** offers verified accounts with 30-day subscription warranty:
 
-- 👑 **[ChatGPT Pro 20X Renewal (¥1300)](/en/products/chatgpt-pro-20x-renew)**: Price cut to ¥1300! 20X compute limit for uninterrupted research and heavy-duty development.
-- 🚀 **[ChatGPT Pro 5X Card Top-Up (¥688)](/en/products/chatgpt-pro-5x-card)**: 5X official quota and o1/o3 reasoning power, instant delivery.
-- ⚡ **[ChatGPT Plus 1-Month Top-Up (From ¥125)](/en/products/chatgpt-plus-ph)**: Affordable gateway to Plus models, 24/7 automated delivery.
+- 👑 **[ChatGPT Pro 20X Renewal ($186)](/en/products/chatgpt-pro-20x-renew)**: Price cut to $186! 20X compute limit for uninterrupted research and heavy-duty development.
+- 🚀 **[ChatGPT Pro 10X Card Top-Up ($101)](/en/products/chatgpt-pro-5x-card)**: 5X official quota and o1/o3 reasoning power, instant delivery.
+- ⚡ **[ChatGPT Plus 1-Month Top-Up (From $19)](/en/products/chatgpt-plus-ph)**: Affordable gateway to Plus models, 24/7 automated delivery.
 - 🌟 **[Claude MAX 20X / 5X Top-Up (From ¥999)](/en/products/claude-max-5x-ios)**: Flagship Claude capacity for 3.7 Sonnet hybrid reasoning.
 - 🔥 **[Grok Super & Heavy Tiers (From ¥399)](/en/products/grok-super-cdk)**: Direct access to Elon Musk's 100k GPU Colossus cluster.

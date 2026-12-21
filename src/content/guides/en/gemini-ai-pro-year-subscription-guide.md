@@ -2,6 +2,7 @@
 title: "Gemini AI Pro 1-Year Subscription Guide"
 description: "Understand Gemini AI Pro one-year top-up, individual account subscription, delivery, privacy, and after-sales notes before ordering."
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 Gemini AI Pro is useful for users who work inside the Google ecosystem and want a longer subscription period. Before ordering, confirm that you understand the account type and delivery process.
@@ -23,4 +24,4 @@ Gemini AI Pro is useful for users who work inside the Google ecosystem and want 
 
 ChengZi AI does not keep your account information. If temporary information is needed for activation, it is only used for that process.
 
-Product page: [Gemini AI Pro 1-Year Top-up](/en/products/gemini-pro-year-account)
+Product page: [Gemini AI Pro 1-Year Top-up](/en/products/gemini-pro-ios)

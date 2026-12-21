@@ -2,7 +2,7 @@
 title: "Alibaba Qwen3.8-Flash-Next Deep Dive: Previewing Qwen 4 Architecture and Multimodal Optimization"
 description: "An architectural evaluation of Alibaba's Qwen3.8-Flash-Next multimodal model released in late August 2026. Explore its high-density chart reasoning, progressive vision attention, and low-cost API deployment."
 date: "2026-08-30"
-lastModified: "2026-08-30T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # Alibaba Qwen3.8-Flash-Next Deep Dive: Previewing Qwen 4 Architecture and Multimodal Optimization
@@ -35,7 +35,7 @@ Featuring Progressive Multi-Scale Vision Attention and high-throughput inference
 
 ## Recommended Official AI Accounts
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1 reasoning power and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: Uncapped compute power for enterprise development.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: Includes official card binding for Google's 2M token flagship model.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: xAI supercomputing power with real-time web access.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1 reasoning power and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: Uncapped compute power for enterprise development.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: Includes official card binding for Google's 2M token flagship model.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: xAI supercomputing power with real-time web access.

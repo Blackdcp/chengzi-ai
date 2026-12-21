@@ -2,10 +2,12 @@
 title: "Gemini Pro 18个月会员成品号深度实测：为什么 2-3 年老 Gmail 账号与 7 天养号期是防封关键？"
 description: "深度评测橙子 AI 全新上线的 Gemini Pro 18个月会员成品号（仅 ¥45，折合每月 ¥2.5）。详解 Google Gemini Advanced、NotebookLM Plus、Veo 视频生成权益及 2-3 年老 Gmail 7 天防风控养号指南。"
 date: "2026-10-10"
-lastModified: "2026-10-10T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # Gemini Pro 18个月会员成品号深度实测：为什么 2-3 年老 Gmail 账号与 7 天养号期是防封关键？
+
+> **2026 年 12 月最新在售提醒**：本文评测的早期 ¥45 特殊批次 Gemini Pro 18个月/3个月成品号因上游渠道调整与无质保风险**现已正式下架**。如需稳定使用 Gemini 4、NotebookLM Plus 与 Google Antigravity（反重力），请直接选购当前全系带官方订阅质保的 iOS 正规直充方案：[Gemini Pro 月卡 iOS 官方直充（¥139）](/zh/products/gemini-pro-ios)、[Gemini Ultra 5X（¥759）](/zh/products/gemini-ultra-5x-ios) 或 [Gemini Ultra 20X（¥1530）](/zh/products/gemini-ultra-20x-ios)，详见最新[2026 谷歌 Gemini Pro 与 Ultra 5X/20X iOS 官方直充指南](/zh/guides/google-gemini-pro-vs-ultra-5x-20x-ios-topup-guide-2026)。
 
 在 2026 年的海外大模型订阅市场中，Google 旗下的 **Gemini Pro（Google One AI Premium）** 凭借超长百万级上下文窗口、深度集成的 **NotebookLM Plus** 文献工作台以及 **Veo** 视频生成能力，成为了科研学者、留学生、内容创作者与全栈开发者的核心工具。
 
@@ -70,5 +72,5 @@ lastModified: "2026-10-10T08:00:00.000Z"
 
 - 🔥 **[Gemini Pro 18个月会员 2-3年老邮箱成品号 (¥45)](/zh/products/gemini-pro-18m)**：折合每月仅 ¥2.5 元！自动发货带 2FA，畅享 Gemini Pro 与 NotebookLM。
 - 👑 **[ChatGPT Pro 200刀月卡 官方卡充 (¥1300)](/zh/products/chatgpt-pro-20x-renew)**：比官方美元汇率立省 ¥150+，充值自己账号，30 天质保。
-- 💡 **[ChatGPT Plus 菲区半价成品号 (¥79)](/zh/products/chatgpt-plus-ph-account)** 与 **[菲区官方卡充 (¥125)](/zh/products/chatgpt-plus-ph)**：击穿官方 $20 美元原价，日常生产力首选。
+- 💡 **[ChatGPT Plus 菲区半价成品号 (¥85)](/zh/products/chatgpt-plus-ph-account)** 与 **[菲区官方卡充 (¥129)](/zh/products/chatgpt-plus-ph)**：击穿官方 $20 美元原价，日常生产力首选。
 - ⚡ **[Claude MAX 5X 月卡 iOS 免密秒充 (¥999)](/zh/products/claude-max-5x-ios)**：直破千元大关，5 倍官方算力，支持 UID 免密直充。

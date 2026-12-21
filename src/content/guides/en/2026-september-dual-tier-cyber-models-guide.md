@@ -2,7 +2,7 @@
 title: "September 2026 Dual-Tier AI Trend: The Rise of General vs Cyber-Mitigation Models"
 description: "An industry analysis of the September 2026 Dual-Tier model release strategy adopted by OpenAI, Anthropic, and Google. Understand the bifurcation between general-purpose models and restricted cyber-defense tiers."
 date: "2026-09-08"
-lastModified: "2026-09-08T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # September 2026 Dual-Tier AI Trend: The Rise of General vs Cyber-Mitigation Models
@@ -40,7 +40,7 @@ This guide examines why leading AI labs have decoupled cybersecurity capabilitie
 
 ## Official Developer Accounts & Subscriptions
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full GPT-6 Astra reasoning capabilities and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Pass (¥1400)](/en/products/chatgpt-pro-20x)**: Uncapped compute power for enterprise development.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: Includes official card binding for Google's 2M token flagship model.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: xAI supercomputing power with real-time web access.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full GPT-6 Astra reasoning capabilities and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Pass (¥1400)](/en/products/chatgpt-pro-20x-renew)**: Uncapped compute power for enterprise development.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: Includes official card binding for Google's 2M token flagship model.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: xAI supercomputing power with real-time web access.

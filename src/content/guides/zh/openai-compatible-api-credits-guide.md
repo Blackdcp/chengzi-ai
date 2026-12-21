@@ -2,6 +2,7 @@
 title: "什么时候应该买 OpenAI 兼容 API 额度，而不是 ChatGPT Plus？"
 description: "说明 API 额度和 ChatGPT Plus 的区别，适合 Cursor、Cline、Claude Code、ChatBox、Cherry Studio、NextChat 等客户端用户。"
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 ChatGPT Plus 和 API 额度不是同一种东西。Plus 面向 ChatGPT 应用体验，API 额度面向客户端和开发工具调用模型。
@@ -28,4 +29,4 @@ ChatGPT Plus 和 API 额度不是同一种东西。Plus 面向 ChatGPT 应用体
 - API 额度不会给 ChatGPT Plus 续费。
 - 不同模型和线路的可用性、扣费倍率可能不同。
 
-入口：[ChatGPT Pro 5X 官方直充](/zh/products/chatgpt-pro-5x) 与 [ChatGPT Pro 20X](/zh/products/chatgpt-pro-20x)
+入口：[ChatGPT Pro 10X 官方直充](/zh/products/chatgpt-pro-5x-card) 与 [ChatGPT Pro 20X](/zh/products/chatgpt-pro-20x-renew)

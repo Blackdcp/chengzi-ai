@@ -2,7 +2,7 @@
 title: "OpenAI Pro 200刀套餐新规全解读：10X与20X额度划分及10月29日老用户续订特权攻略"
 description: "深入解析 2026 年 OpenAI 对 Pro 200 刀套餐的最新政策调整。详解 10X 与 20X 额度划分规则、10月29日资格截止日延期机制、取消订阅与重订衔接全攻略及橙子 AI 官方充值指南。"
 date: "2026-09-29"
-lastModified: "2026-09-29T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI Pro 200刀套餐新规全解读：10X与20X额度划分及10月29日老用户续订特权攻略
@@ -77,8 +77,8 @@ OpenAI 官方计费网关对 Pro 200 套餐额度特权的判定遵循以下状�
 针对 OpenAI 官方的这一关键政策调整，**橙子 AI** 已全面备足官方合规兑换卡密，助力开发者稳妥锁定 20X 算力特权：
 
 - 👑 **[ChatGPT Pro 200刀月卡 充值自己账号 (¥1300)](/zh/products/chatgpt-pro-20x-renew)**：性价比天花板！直充自己账号，老用户在 10 月 29 日前重新订阅仍享 20X 原高额度特权，卡密可囤 3 天，30 天足额质保。
-- 🚀 **[ChatGPT Pro 25X 智利区 500刀套餐 (¥3280)](/zh/products/chatgpt-pro-25x-500)**：算力天花板！专享 25X 超高算力配额，兑换直充 1 个月官方 Pro 500 刀顶配套餐（请勿使用微软邮箱）。
-- ⚡ **[ChatGPT Pro 5X 官方正规卡充 (¥688)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1/o3 深度推理，秒充极速到账。
+- 🚀 **[ChatGPT Pro 50X 智利区 500刀套餐 (¥3370)](/zh/products/chatgpt-pro-25x-500)**：算力天花板！专享 25X 超高算力配额，兑换直充 1 个月官方 Pro 500 刀顶配套餐（请勿使用微软邮箱）。
+- ⚡ **[ChatGPT Pro 10X 官方正规卡充 (¥705)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1/o3 深度推理，秒充极速到账。
 - ⚡ **[Claude MAX 20X 月卡 官方秒充 (¥2600)](/zh/products/claude-max-20x-ios)**：顶配 20 倍 Claude 算力上限，全长文本深度推理无死角，30 天订阅质保。
 - ⚡ **[Claude MAX 5X 月卡 官方秒充 (¥999)](/zh/products/claude-max-5x-ios)**：5 倍 Claude 额度，重度工程师全天候高频编码首选。
 - 🌟 **[Claude Pro 月卡 iOS 官方秒充 (¥159)](/zh/products/claude-pro-ios)**：极速 1-3 分钟到账，畅享 Claude 3.7 Sonnet 混合推理。

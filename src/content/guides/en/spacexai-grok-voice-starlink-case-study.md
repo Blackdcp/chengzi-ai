@@ -2,7 +2,7 @@
 title: "xAI Grok Voice in Production: Scaling Starlink Real-Time AI Support with NVIDIA Vera Clusters"
 description: "A production case study on xAI Grok Voice. Learn how SpaceX and xAI handle over 15,000 daily Starlink customer support calls with full-duplex conversational AI and NVIDIA Vera clusters."
 date: "2026-08-23"
-lastModified: "2026-08-23T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # xAI Grok Voice in Production: Scaling Starlink Real-Time AI Support with NVIDIA Vera Clusters
@@ -35,7 +35,7 @@ Operating as an end-to-end full-duplex voice agent across Starlink's global netw
 
 ## Official AI Subscriptions & Accounts
 
-- 🔥 **[Grok-Super 90-Day Pass (¥520)](/en/products/grok-super-90d)**: Genuine direct subscription to xAI's flagship supercomputing cluster.
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: The $200 tier for uninterrupted research.
-- ⚡ **[Gemini AI Pro Official Subscription](/en/products/gemini-pro-direct)**: Unlock Google's 2,000,000 token context model.
+- 🔥 **[Grok-Super 90-Day Pass (¥520)](/en/products)**: Genuine direct subscription to xAI's flagship supercomputing cluster.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: The $200 tier for uninterrupted research.
+- ⚡ **[Gemini AI Pro Official Subscription](/en/products/gemini-pro-ios)**: Unlock Google's 2,000,000 token context model.

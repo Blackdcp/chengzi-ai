@@ -2,6 +2,7 @@
 title: "Buy ChatGPT Plus: Pre-Order Checklist"
 description: "A practical checklist for users comparing ChatGPT Plus monthly passes, ready accounts, and renewal services before placing an order."
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 Buying ChatGPT Plus access is not only about the price. The safer decision is to match the product type to your real use case: temporary access, your own account renewal, or a ready-to-use account.
@@ -23,10 +24,10 @@ Buying ChatGPT Plus access is not only about the price. The safer decision is to
 
 ## Product entry points
 
-- [ChatGPT Plus monthly pass](/en/products/chatgpt-plus-monthly-code)
-- [ChatGPT Plus renewal](/en/products/chatgpt-plus-renewal)
-- [ChatGPT Plus ready account](/en/products/chatgpt-plus-ready-account)
-- [ChatGPT Pro 20X monthly pass](/en/products/chatgpt-pro-20x-fast)
+- [ChatGPT Plus monthly pass](/en/products/chatgpt-plus-ph)
+- [ChatGPT Plus renewal](/en/products/chatgpt-plus-ios)
+- [ChatGPT Plus ready account](/en/products/chatgpt-plus-ready)
+- [ChatGPT Pro 20X monthly pass](/en/products/chatgpt-pro-20x-renew)
 
 ## Common mistakes
 

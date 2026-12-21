@@ -21,7 +21,7 @@ const languages = ['zh', 'en'] as const
 const copy = {
   zh: {
     title: 'AI 官方账号与会员直充产品',
-    description: '集中展示橙子 AI 的官方账号与会员直充服务，涵盖 ChatGPT Plus/Pro、Claude Pro/MAX、Grok 全系与 Gemini Pro。',
+    description: '集中展示橙子 AI 的官方账号与会员直充服务，涵盖 ChatGPT Plus、Pro 10X/20X/50X、Codex 点数额度、Claude MAX 5X 过K与验证、以及 Gemini Pro/Ultra 5X/20X 官方直充。',
     kicker: '官方现货',
     home: '返回首页',
     guidesLink: '查看实用教程',
@@ -42,7 +42,7 @@ const copy = {
       },
       gemini: {
         title: 'Gemini Pro / Ultra 会员 iOS 官方直充',
-        description: 'Gemini Pro 与 Gemini Ultra 5X 月卡 iOS 官方正规直充自己账户，享订阅质保。',
+        description: 'Gemini Pro、Gemini Ultra 5X 与 Gemini Ultra 20X 月卡 iOS 官方正规直充自己账户，享订阅质保。',
       },
       other: {
         title: '其他服务',
@@ -52,7 +52,7 @@ const copy = {
   },
   en: {
     title: 'Official AI Accounts & Subscriptions',
-    description: 'Official account subscriptions from Orange AI, featuring ChatGPT Plus/Pro, Claude Pro/MAX, Grok, and Gemini Pro.',
+    description: 'Official AI subscriptions and top-ups from Orange AI, covering ChatGPT Plus, Pro 10X/20X/50X, Codex Credits, Claude MAX 5X & KYC/Portal Verification, and Gemini Pro/Ultra 5X/20X.',
     kicker: 'Verified Stock',
     home: 'Back home',
     guidesLink: 'Practical Guides',
@@ -73,7 +73,7 @@ const copy = {
       },
       gemini: {
         title: 'Gemini Pro & Ultra Official iOS Top-ups',
-        description: 'Official iOS direct top-ups for Gemini Pro and Gemini Ultra 5X with subscription warranty.',
+        description: 'Official iOS direct top-ups for Gemini Pro, Gemini Ultra 5X, and Gemini Ultra 20X with subscription warranty.',
       },
       other: {
         title: 'Other Services',

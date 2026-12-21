@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import RootRedirectClient from "./RootRedirectClient";
 
-const title = "橙子 AI — 主流 AI 账号和低价 API 资源，一站下单";
-const description = "买 AI 账号、买 API 额度。网页直接下单，按商品类型交付账号、卡密、充值说明或额度码。";
+const title = "橙子 AI — ChatGPT Pro、Codex 点数、Claude 过K与 Gemini Ultra 官方直充";
+const description = "专注主流 AI 官方正规会员直充与高权重独享成品号：ChatGPT Plus/Pro 10X–50X、Codex 额外点数、Claude MAX 5X 与 KYC 验证、Gemini Pro/Ultra iOS 直充。";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://cheng-zi-ai.com"),

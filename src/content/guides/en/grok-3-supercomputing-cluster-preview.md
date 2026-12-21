@@ -2,7 +2,7 @@
 title: "xAI Grok 3 Technical Preview: Supercomputing Cluster & Real-Time Search Benchmarks"
 description: "An inside look at Elon Musk's xAI Grok 3 model powered by the 100,000 GPU Colossus supercomputing cluster. Discover real-time X search integration and benchmark results."
 date: "2026-08-25"
-lastModified: "2026-08-25T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # xAI Grok 3 Technical Preview: Supercomputing Cluster & Real-Time Search Benchmarks
@@ -46,7 +46,7 @@ Grok 3 excels at low-level C, Rust, kernel debugging, and concurrency analysis, 
 
 ## Verified Subscriptions & High-Tier AI Accounts
 
-- 🔥 **[Grok-Super 90-Day Pass (¥520)](/en/products/grok-super-90d)**: Genuine direct subscription to xAI's flagship supercomputing cluster.
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: The $200 tier for uninterrupted research.
-- ⚡ **[Gemini AI Pro Official Subscription](/en/products/gemini-pro-direct)**: Unlock Google's 2,000,000 token context model.
+- 🔥 **[Grok-Super 90-Day Pass (¥520)](/en/products)**: Genuine direct subscription to xAI's flagship supercomputing cluster.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: The $200 tier for uninterrupted research.
+- ⚡ **[Gemini AI Pro Official Subscription](/en/products/gemini-pro-ios)**: Unlock Google's 2,000,000 token context model.

@@ -2,6 +2,7 @@
 title: "ChatGPT Pro 和 Plus 怎么选？什么时候值得买 Pro"
 description: "对比 ChatGPT Pro 与 Plus，帮助 AI Coding、深度研究和日常使用用户判断该买哪个。"
 date: "2026-07-03"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 很多日常用户用 Plus 就够了。Pro 更适合高强度工作流，尤其是 AI Coding、文件分析和长时间研究。
@@ -30,6 +31,6 @@ date: "2026-07-03"
 
 相关入口：
 
-- [ChatGPT Plus 国内直连月卡](/zh/products/chatgpt-plus-monthly-code)
-- [ChatGPT Pro 5X 官方直充](/zh/products/chatgpt-pro-5x)
-- [ChatGPT Pro 20X 旗舰版](/zh/products/chatgpt-pro-20x)
+- [ChatGPT Plus 国内直连月卡](/zh/products/chatgpt-plus-ph)
+- [ChatGPT Pro 10X 官方直充](/zh/products/chatgpt-pro-5x-card)
+- [ChatGPT Pro 20X 旗舰版](/zh/products/chatgpt-pro-20x-renew)

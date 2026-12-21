@@ -2,7 +2,7 @@
 title: "OpenAI Pro $200 Plan Policy Update: 10X vs 20X Quota Breakdown & Oct 29 Extension Guide"
 description: "A comprehensive guide to OpenAI's latest Pro $200 tier adjustments in late 2026. Learn how the 10X vs 20X quota tiers work, the October 29 deadline for grandfathered users, cancellation nuances, and official card renewal procedures."
 date: "2026-09-29"
-lastModified: "2026-09-29T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI Pro $200 Plan Policy Update: 10X vs 20X Quota Breakdown & Oct 29 Extension Guide
@@ -55,10 +55,10 @@ Many users worry that cancelling auto-renew causes immediate service termination
 
 | Renewal Path | Compute Multiplier | Price & Pricing Efficiency | Action Timeline | Target Audience |
 | :--- | :--- | :--- | :--- | :--- |
-| **Official Card Renewal (Recommended)** | **20X Grandfathered Quota** | **¥1300 (Reduced from ¥2300)** | **Must activate before Oct 29** | Existing Pro users, AI researchers |
+| **Official Card Renewal (Recommended)** | **20X Grandfathered Quota** | **$186 (Reduced from ¥2300)** | **Must activate before Oct 29** | Existing Pro users, AI researchers |
 | **Upgrade to 25X Chile Flagship** | **25X Maximum Ceiling** | **¥3500 ($500 Plan)** | Immediate (No Microsoft email) | Multi-agent swarms, quantitative funds |
-| **Post-Deadline Renewal** | 10X Standard Base | ¥1300 - 1400 | After October 29, 2026 | New users or moderate coding tasks |
-| **Pro 5X Mid-Tier** | 5X Official Multiplier | ¥900 (Card) / ¥950 (iOS) | Continuous availability | Full-stack software engineers |
+| **Post-Deadline Renewal** | 10X Standard Base | $186 - 1400 | After October 29, 2026 | New users or moderate coding tasks |
+| **Pro 10X Mid-Tier** | 5X Official Multiplier | ¥900 (Card) / ¥950 (iOS) | Continuous availability | Full-stack software engineers |
 
 ---
 
@@ -76,9 +76,9 @@ Many users worry that cancelling auto-renew causes immediate service termination
 
 To ensure users secure their 20X compute rights before October 29, **Chengzi AI** maintains dedicated inventory of official redemption keys:
 
-- 👑 **[ChatGPT Pro $200 Monthly Card (¥1300)](/en/products/chatgpt-pro-20x-renew)**: Top value! Top up your own account, retain 20X quota if renewed before Oct 29, stockable for 3 days with full 30-day warranty.
-- 🚀 **[ChatGPT Pro 25X Chile $500 Plan (¥3280)](/en/products/chatgpt-pro-25x-500)**: Ultimate compute! 25X exclusive compute allocation, official card redemption directly to your account (Microsoft email prohibited).
-- ⚡ **[ChatGPT Pro 5X Official Card (¥688)](/en/products/chatgpt-pro-5x-card)**: 5X official capacity with full o1/o3 reasoning, instant delivery.
+- 👑 **[ChatGPT Pro $200 Monthly Card ($186)](/en/products/chatgpt-pro-20x-renew)**: Top value! Top up your own account, retain 20X quota if renewed before Oct 29, stockable for 3 days with full 30-day warranty.
+- 🚀 **[ChatGPT Pro 50X Chile $500 Plan ($482)](/en/products/chatgpt-pro-25x-500)**: Ultimate compute! 25X exclusive compute allocation, official card redemption directly to your account (Microsoft email prohibited).
+- ⚡ **[ChatGPT Pro 10X Official Card ($101)](/en/products/chatgpt-pro-5x-card)**: 5X official capacity with full o1/o3 reasoning, instant delivery.
 - ⚡ **[Claude MAX 20X Monthly Card (¥2600)](/en/products/claude-max-20x-ios)**: 20X Claude compute ceiling with unlimited context reasoning, 30-day warranty.
 - ⚡ **[Claude MAX 5X Monthly Card (¥999)](/en/products/claude-max-5x-ios)**: 5X capacity for uninterrupted engineering sprints.
 - 🌟 **[Claude Pro Monthly Card (¥159)](/en/products/claude-pro-ios)**: 1-3 minute fast delivery via iOS in-app channel.

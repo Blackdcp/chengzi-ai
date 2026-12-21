@@ -2,7 +2,7 @@
 title: "OpenAI o1 Benchmarks & Prompt Engineering for Complex Code Reasoning"
 description: "A comprehensive performance benchmark of OpenAI o1 (Project Strawberry) across algorithmic coding, competitive math, and system design. Includes prompt engineering optimization strategies."
 date: "2026-08-22"
-lastModified: "2026-08-22T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # OpenAI o1 Benchmarks & Prompt Engineering for Complex Code Reasoning
@@ -50,7 +50,7 @@ This guide analyzes o1's performance across competitive coding and complex archi
 
 ## Premium Account & Quota Recommendations
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: The $200 tier for uninterrupted, high-concurrency research.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: 2M token context for massive multi-file audits.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: xAI supercomputing cluster with real-time web search.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1 reasoning capabilities and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: The $200 tier for uninterrupted, high-concurrency research.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: 2M token context for massive multi-file audits.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: xAI supercomputing cluster with real-time web search.

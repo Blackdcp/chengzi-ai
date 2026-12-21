@@ -2,7 +2,7 @@
 title: "SuperGrok Heavy 300 刀旗舰版全面评测：十万卡 Colossus 集群与全网实时检索"
 description: "深度解构 xAI 顶配 300 美元每月套餐 SuperGrok Heavy。全面实测其在孟菲斯十万卡液冷 Colossus 超算集群驱动下的实时推演、多模态复杂金融分析、无过滤真相检索能力，并对比 ChatGPT Pro 20X 与 Claude MAX 20X。"
 date: "2026-09-15"
-lastModified: "2026-09-15T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # SuperGrok Heavy 300 刀旗舰版全面评测：十万卡 Colossus 集群与全网实时检索
@@ -97,6 +97,6 @@ xAI 构建的 Colossus 超算集群是全球目前单一地点运行的最大规
 - 🔥 **[SuperGrok Heavy 月卡 官网正规充值/成品号 (¥2800)](/zh/products/grok-heavy-300)**：xAI 旗舰顶配 300 刀套餐，支持充值自用账号或直接交付现成独享号，专人跟进制作，30 天全程质保。
 - 🌟 **[Grok Super 月卡 iOS 官方正规充值 (¥399)](/zh/products/grok-super-cdk)**：高性价比体验马斯克 xAI 强劲算力，全端（Web/iOS/Android）通用，秒发 CDK。
 - 👑 **[ChatGPT Pro 20X 月卡 在期卡充续费 (¥1300)](/zh/products/chatgpt-pro-20x-renew)**：最新直降特惠！OpenAI 顶配 20X 旗舰算力，在期续费首选。
-- 🚀 **[ChatGPT Pro 5X 官方正规卡充 (¥688)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1 深度推理，秒充极速到账。
+- 🚀 **[ChatGPT Pro 10X 官方正规卡充 (¥705)](/zh/products/chatgpt-pro-5x-card)**：官方正规卡充，5 倍官方用量与满血 o1 深度推理，秒充极速到账。
 - ⚡ **[Claude MAX 20X 月卡 官方秒充 (¥2600)](/zh/products/claude-max-20x-ios)**：顶配 20 倍 Claude 算力上限，全长文本深度推理无死角。
 - ⚡ **[Claude MAX 5X 月卡 官方秒充 (¥999)](/zh/products/claude-max-5x-ios)**：5 倍 Claude 额度，重度工程师全天候高频编码首选。

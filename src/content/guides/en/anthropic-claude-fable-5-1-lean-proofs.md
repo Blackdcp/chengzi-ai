@@ -2,7 +2,7 @@
 title: "Anthropic Claude Fable 5.1 & Mythos 5.1: Automated Lean Formal Proofs and Enterprise Security"
 description: "A comprehensive review of Anthropic's Claude Fable 5.1 and the gated security model Mythos 5.1 released in September 2026. Discover automated Lean 4 interactive theorem proving and enterprise zero-hallucination benchmarks."
 date: "2026-09-01"
-lastModified: "2026-09-01T08:00:00.000Z"
+lastModified: "2026-12-21T14:00:00.000Z"
 ---
 
 # Anthropic Claude Fable 5.1 & Mythos 5.1: Automated Lean Formal Proofs and Enterprise Security
@@ -36,7 +36,7 @@ A standout capability of Fable 5.1 is its end-to-end automation in the **Lean 4 
 
 ## Verified Subscriptions & High-Tier AI Accounts
 
-- 🚀 **[ChatGPT Pro 5X Official Recharge (¥860)](/en/products/chatgpt-pro-5x)**: 5x official quota with full o1/GPT-6 reasoning power and instant delivery.
-- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x)**: Uncapped compute power for enterprise development.
-- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-direct)**: Includes official card binding for Google's 2M token flagship model.
-- 🔥 **[Grok-Super 3 Months Pass](/en/products/grok-super-90d)**: xAI supercomputing power with real-time web access.
+- 🚀 **[ChatGPT Pro 10X Official Card Top-up ($101)](/en/products/chatgpt-pro-5x-card)**: 5x official quota with full o1/GPT-6 reasoning power and instant delivery.
+- 👑 **[ChatGPT Pro 20X Flagship Code (¥1400)](/en/products/chatgpt-pro-20x-renew)**: Uncapped compute power for enterprise development.
+- ⚡ **[Gemini Pro Official Recharge](/en/products/gemini-pro-ios)**: Includes official card binding for Google's 2M token flagship model.
+- 🔥 **[Grok-Super 3 Months Pass](/en/products)**: xAI supercomputing power with real-time web access.
