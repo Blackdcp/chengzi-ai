@@ -4,8 +4,8 @@
   "categoryName": "Gemini",
   "title": "Gemini Pro 月卡｜iOS 官方正规充值【质保订阅】",
   "subtitle": "Google AI Pro（官方 $19.99/月 ≈ ¥145 档）iOS 官方正规直充自己账号！免海外双币卡，享完整订阅质保。",
-  "price": 139,
-  "order": 99,
+  "price": 135,
+  "order": 25,
   "tags": [
     "Gemini Pro",
     "1X",
@@ -18,8 +18,8 @@
     "iOS 官方正规渠道直充自己 Google 账号，安全稳定",
     "畅享 Gemini Pro 旗舰模型、NotebookLM Plus 与 2TB 云存储，享订阅质保"
   ],
-  "inStock": false,
-  "buyButtonText": "下单充值 ￥139",
+  "inStock": true,
+  "buyButtonText": "下单充值 ￥135",
   "actionType": "buy",
   "orderName": "Gemini Pro 月卡（iOS官方直充）",
   "isHot": true,

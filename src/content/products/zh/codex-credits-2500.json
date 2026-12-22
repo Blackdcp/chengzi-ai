@@ -5,7 +5,7 @@
   "title": "Codex 2500 点数额度充值｜直充自己账号【需有效订阅】",
   "subtitle": "为您的 ChatGPT / Codex 账号直充 2500 点数额度，充值后立即到账！适用于 Plus / Pro 订阅用户扩充 Codex 编码额度（非 API 余额）。",
   "price": 785,
-  "order": 99,
+  "order": 16,
   "tags": [
     "Codex",
     "2500点数",
@@ -18,7 +18,7 @@
     "充值后立即到账，突破 Plus / Pro 周限额与会话限额",
     "无需海外双币信用卡，安全便捷"
   ],
-  "inStock": false,
+  "inStock": true,
   "buyButtonText": "下单充值 ￥785",
   "actionType": "buy",
   "orderName": "Codex 2500 点数额度充值",
