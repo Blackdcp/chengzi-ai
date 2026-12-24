@@ -4,8 +4,8 @@
   "categoryName": "ChatGPT",
   "title": "ChatGPT Pro 10X | 1 Month | iOS Official Top-up [Instant][30D Warranty]",
   "subtitle": "[10X - $100 Tier] Official iOS top-up directly to your own account. Instant activation with 30-day warranty.",
-  "price": 105,
-  "order": 99,
+  "price": 103,
+  "order": 10,
   "tags": [
     "Pro 10X",
     "iOS Top-up",
@@ -18,8 +18,8 @@
     "无需提供账号密码",
     "30 天全程质保"
   ],
-  "inStock": false,
-  "buyButtonText": "Buy Now $105",
+  "inStock": true,
+  "buyButtonText": "Buy Now $103",
   "actionType": "buy",
   "orderName": "ChatGPT Pro 10X iOS Top-up",
   "isHot": true,
