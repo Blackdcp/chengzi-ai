@@ -5,7 +5,7 @@
   "title": "ChatGPT Plus Monthly | iOS Official Top-up [30D Warranty][Instant][3D Stockable]",
   "subtitle": "Top up your own account. Matches official $20 exchange rate via iOS official channel, no password required.",
   "price": 21,
-  "order": 5,
+  "order": 99,
   "tags": [
     "iOS Top-up",
     "Instant",
@@ -18,7 +18,7 @@
     "提供 30 天订阅质保",
     "卡密可囤三天"
   ],
-  "inStock": true,
+  "inStock": false,
   "buyButtonText": "Buy Now $21",
   "actionType": "buy",
   "orderName": "ChatGPT Plus 月卡（iOS 充值）",
